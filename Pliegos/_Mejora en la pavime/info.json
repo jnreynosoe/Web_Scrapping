@@ -1,0 +1,994 @@
+{
+    "summary": [
+        "Id licitación: 164-2025; Órgano de Contratación: Pleno del Ayuntamiento de Los Tojos; Importe: 132231.4 EUR; Estado: PUB"
+    ],
+    "updated": [
+        "2025-10-12T13:47:12.710+02:00"
+    ],
+    "AwardingTerms": [
+        [
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "MEJORAS"
+                    },
+                    {
+                        "Note": "SEGUN PCAP"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "2"
+                    },
+                    {
+                        "WeightNumeric": "15"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "SUBJ"
+                    },
+                    {
+                        "Description": "VARIANTES"
+                    },
+                    {
+                        "Note": "SEGUN PCAP"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "99"
+                    },
+                    {
+                        "WeightNumeric": "25"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "AMPLIACION GARANTIA"
+                    },
+                    {
+                        "Note": "SEGUN PCAP"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "2"
+                    },
+                    {
+                        "WeightNumeric": "10"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "OFERTA ECONOMICA"
+                    },
+                    {
+                        "Note": "SEGUN FORMULA"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "1"
+                    },
+                    {
+                        "WeightNumeric": "50"
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderingTerms": [
+        [
+            {
+                "RequiredCurriculaIndicator": "false"
+            },
+            {
+                "FundingProgramCode": "NO-EU"
+            },
+            {
+                "ProcurementNationalLegislationCode": "3"
+            },
+            {
+                "RequiredFinancialGuarantee": [
+                    {
+                        "GuaranteeTypeCode": "2"
+                    },
+                    {
+                        "AmountRate": "5"
+                    }
+                ]
+            },
+            {
+                "ProcurementLegislationDocumentReference": [
+                    {
+                        "ID": "N/A"
+                    }
+                ]
+            },
+            {
+                "TendererQualificationRequest": [
+                    {
+                        "TechnicalEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                            },
+                            {
+                                "Description": "TRABAJOS REALIZADOS CON CERTIFICADOS BUENA EJECUCION"
+                            },
+                            {
+                                "ThresholdQuantity": "198347.1"
+                            }
+                        ]
+                    },
+                    {
+                        "FinancialEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "5"
+                            },
+                            {
+                                "Description": "CIFRA ANUAL NEGOCIOS"
+                            },
+                            {
+                                "ThresholdQuantity": "198347.1"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "AwardingTerms": [
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "MEJORAS"
+                            },
+                            {
+                                "Note": "SEGUN PCAP"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "2"
+                            },
+                            {
+                                "WeightNumeric": "15"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "SUBJ"
+                            },
+                            {
+                                "Description": "VARIANTES"
+                            },
+                            {
+                                "Note": "SEGUN PCAP"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "99"
+                            },
+                            {
+                                "WeightNumeric": "25"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "AMPLIACION GARANTIA"
+                            },
+                            {
+                                "Note": "SEGUN PCAP"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "2"
+                            },
+                            {
+                                "WeightNumeric": "10"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "OFERTA ECONOMICA"
+                            },
+                            {
+                                "Note": "SEGUN FORMULA"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "1"
+                            },
+                            {
+                                "WeightNumeric": "50"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderRecipientParty": [
+                    {
+                        "EndpointID": "https://contrataciondelestado.es"
+                    }
+                ]
+            },
+            {
+                "Language": [
+                    {
+                        "ID": "es"
+                    }
+                ]
+            }
+        ]
+    ],
+    "RequiredFinancialGuarantee": [
+        [
+            {
+                "GuaranteeTypeCode": "2"
+            },
+            {
+                "AmountRate": "5"
+            }
+        ]
+    ],
+    "ContractFolderStatus": [
+        [
+            {
+                "ContractFolderID": "164-2025"
+            },
+            {
+                "ContractFolderStatusCode": "PUB"
+            },
+            {
+                "LocatedContractingParty": [
+                    {
+                        "ContractingPartyTypeCode": "3"
+                    },
+                    {
+                        "ActivityCode": "1"
+                    },
+                    {
+                        "BuyerProfileURIID": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=wnFYgaveW7k%3D"
+                    },
+                    {
+                        "Party": [
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "L01390860"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "P3908600D"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "30232420038302"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Pleno del Ayuntamiento de Los Tojos"
+                                    }
+                                ]
+                            },
+                            {
+                                "PostalAddress": [
+                                    {
+                                        "CityName": "Correpoco (Cantabria)"
+                                    },
+                                    {
+                                        "PostalZone": "39518"
+                                    },
+                                    {
+                                        "AddressLine": [
+                                            {
+                                                "Line": "Ctra. General s/n"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "Contact": [
+                                    {
+                                        "Name": "Pleno del Ayuntamiento de Los Tojos"
+                                    },
+                                    {
+                                        "Telephone": "942706087"
+                                    },
+                                    {
+                                        "Telefax": "942706318"
+                                    },
+                                    {
+                                        "ElectronicMail": "aytolostojos@hotmail.com"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ParentLocatedParty": [
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Los Tojos"
+                                    }
+                                ]
+                            },
+                            {
+                                "ParentLocatedParty": [
+                                    {
+                                        "PartyName": [
+                                            {
+                                                "Name": "Ayuntamientos"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "ParentLocatedParty": [
+                                            {
+                                                "PartyName": [
+                                                    {
+                                                        "Name": "Cantabria"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "ParentLocatedParty": [
+                                                    {
+                                                        "PartyName": [
+                                                            {
+                                                                "Name": "ENTIDADES LOCALES"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "ParentLocatedParty": [
+                                                            {
+                                                                "PartyName": [
+                                                                    {
+                                                                        "Name": "Sector Público"
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ProcurementProject": [
+                    {
+                        "Name": "\"Mejora en la pavimentación del conjunto histórico de Bárcena Mayor (BIC) Y otras actuaciones."
+                    },
+                    {
+                        "TypeCode": "3"
+                    },
+                    {
+                        "SubTypeCode": "4525"
+                    },
+                    {
+                        "MixContractIndicator": "false"
+                    },
+                    {
+                        "BudgetAmount": [
+                            {
+                                "EstimatedOverallContractAmount": "132231.4"
+                            },
+                            {
+                                "TotalAmount": "159999.99"
+                            },
+                            {
+                                "TaxExclusiveAmount": "132231.4"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "45000000"
+                            }
+                        ]
+                    },
+                    {
+                        "RealizedLocation": [
+                            {
+                                "CountrySubentity": "Cantabria"
+                            },
+                            {
+                                "CountrySubentityCode": "ES130"
+                            },
+                            {
+                                "Address": [
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "PlannedPeriod": [
+                            {
+                                "DurationMeasure": "4"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingTerms": [
+                    {
+                        "RequiredCurriculaIndicator": "false"
+                    },
+                    {
+                        "FundingProgramCode": "NO-EU"
+                    },
+                    {
+                        "ProcurementNationalLegislationCode": "3"
+                    },
+                    {
+                        "RequiredFinancialGuarantee": [
+                            {
+                                "GuaranteeTypeCode": "2"
+                            },
+                            {
+                                "AmountRate": "5"
+                            }
+                        ]
+                    },
+                    {
+                        "ProcurementLegislationDocumentReference": [
+                            {
+                                "ID": "N/A"
+                            }
+                        ]
+                    },
+                    {
+                        "TendererQualificationRequest": [
+                            {
+                                "TechnicalEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                                    },
+                                    {
+                                        "Description": "TRABAJOS REALIZADOS CON CERTIFICADOS BUENA EJECUCION"
+                                    },
+                                    {
+                                        "ThresholdQuantity": "198347.1"
+                                    }
+                                ]
+                            },
+                            {
+                                "FinancialEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "5"
+                                    },
+                                    {
+                                        "Description": "CIFRA ANUAL NEGOCIOS"
+                                    },
+                                    {
+                                        "ThresholdQuantity": "198347.1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingTerms": [
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "MEJORAS"
+                                    },
+                                    {
+                                        "Note": "SEGUN PCAP"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "2"
+                                    },
+                                    {
+                                        "WeightNumeric": "15"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "SUBJ"
+                                    },
+                                    {
+                                        "Description": "VARIANTES"
+                                    },
+                                    {
+                                        "Note": "SEGUN PCAP"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "99"
+                                    },
+                                    {
+                                        "WeightNumeric": "25"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "AMPLIACION GARANTIA"
+                                    },
+                                    {
+                                        "Note": "SEGUN PCAP"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "2"
+                                    },
+                                    {
+                                        "WeightNumeric": "10"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "OFERTA ECONOMICA"
+                                    },
+                                    {
+                                        "Note": "SEGUN FORMULA"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "1"
+                                    },
+                                    {
+                                        "WeightNumeric": "50"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "TenderRecipientParty": [
+                            {
+                                "EndpointID": "https://contrataciondelestado.es"
+                            }
+                        ]
+                    },
+                    {
+                        "Language": [
+                            {
+                                "ID": "es"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingProcess": [
+                    {
+                        "ProcedureCode": "9"
+                    },
+                    {
+                        "UrgencyCode": "2"
+                    },
+                    {
+                        "ContractingSystemCode": "0"
+                    },
+                    {
+                        "SubmissionMethodCode": "1"
+                    },
+                    {
+                        "OverThresholdIndicator": "false"
+                    },
+                    {
+                        "DocumentAvailabilityPeriod": [
+                            {
+                                "EndDate": "2025-11-03"
+                            },
+                            {
+                                "EndTime": "14:00:00"
+                            }
+                        ]
+                    },
+                    {
+                        "TenderSubmissionDeadlinePeriod": [
+                            {
+                                "EndDate": "2025-11-03"
+                            },
+                            {
+                                "EndTime": "23:59:00"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "LegalDocumentReference": [
+                    {
+                        "ID": "PCAP BARCENA MAYOR DEFINITIVO.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=nDsce9J7oabSAEFjc7qv%2BRBg38otB/arDjkGgYExdk49Vrr2LgN3iFc6R6SZ/uxoGw86ISv/IvSQcjNZ8DsYlLaIiI9ziM3/i0zHmsZt0ozVTD3T98KC0nSgQFM0q%2B5s&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "gK7lEDeZD/cR27VG+uVrbkZwGD0="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TechnicalDocumentReference": [
+                    {
+                        "ID": "PROYECTO BARCENA MAYOR.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=WlhG9FQ5YZQi85uPyKGOpL7SqT/YSIMC0EZt6%2B72qPLGBBCdG2LaPMG1m7h/u4iRBr1fqhuZ/pBwdCCg6Y7BN9OsPI52B0nKuw7gUeRE5RZt/o8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "XsPT/HB2++GslGOO4zMCatS3tuQ="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CD"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CN"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TendererQualificationRequest": [
+        [
+            {
+                "TechnicalEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                    },
+                    {
+                        "Description": "TRABAJOS REALIZADOS CON CERTIFICADOS BUENA EJECUCION"
+                    },
+                    {
+                        "ThresholdQuantity": "198347.1"
+                    }
+                ]
+            },
+            {
+                "FinancialEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "5"
+                    },
+                    {
+                        "Description": "CIFRA ANUAL NEGOCIOS"
+                    },
+                    {
+                        "ThresholdQuantity": "198347.1"
+                    }
+                ]
+            }
+        ]
+    ],
+    "ExternalReference": [
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=nDsce9J7oabSAEFjc7qv%2BRBg38otB/arDjkGgYExdk49Vrr2LgN3iFc6R6SZ/uxoGw86ISv/IvSQcjNZ8DsYlLaIiI9ziM3/i0zHmsZt0ozVTD3T98KC0nSgQFM0q%2B5s&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "gK7lEDeZD/cR27VG+uVrbkZwGD0="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=WlhG9FQ5YZQi85uPyKGOpL7SqT/YSIMC0EZt6%2B72qPLGBBCdG2LaPMG1m7h/u4iRBr1fqhuZ/pBwdCCg6Y7BN9OsPI52B0nKuw7gUeRE5RZt/o8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "XsPT/HB2++GslGOO4zMCatS3tuQ="
+            }
+        ]
+    ],
+    "ProcurementProject": [
+        [
+            {
+                "Name": "\"Mejora en la pavimentación del conjunto histórico de Bárcena Mayor (BIC) Y otras actuaciones."
+            },
+            {
+                "TypeCode": "3"
+            },
+            {
+                "SubTypeCode": "4525"
+            },
+            {
+                "MixContractIndicator": "false"
+            },
+            {
+                "BudgetAmount": [
+                    {
+                        "EstimatedOverallContractAmount": "132231.4"
+                    },
+                    {
+                        "TotalAmount": "159999.99"
+                    },
+                    {
+                        "TaxExclusiveAmount": "132231.4"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "45000000"
+                    }
+                ]
+            },
+            {
+                "RealizedLocation": [
+                    {
+                        "CountrySubentity": "Cantabria"
+                    },
+                    {
+                        "CountrySubentityCode": "ES130"
+                    },
+                    {
+                        "Address": [
+                            {
+                                "Country": [
+                                    {
+                                        "IdentificationCode": "ES"
+                                    },
+                                    {
+                                        "Name": "España"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "PlannedPeriod": [
+                    {
+                        "DurationMeasure": "4"
+                    }
+                ]
+            }
+        ]
+    ],
+    "Party": [
+        [
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "L01390860"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "P3908600D"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "30232420038302"
+                    }
+                ]
+            },
+            {
+                "PartyName": [
+                    {
+                        "Name": "Pleno del Ayuntamiento de Los Tojos"
+                    }
+                ]
+            },
+            {
+                "PostalAddress": [
+                    {
+                        "CityName": "Correpoco (Cantabria)"
+                    },
+                    {
+                        "PostalZone": "39518"
+                    },
+                    {
+                        "AddressLine": [
+                            {
+                                "Line": "Ctra. General s/n"
+                            }
+                        ]
+                    },
+                    {
+                        "Country": [
+                            {
+                                "IdentificationCode": "ES"
+                            },
+                            {
+                                "Name": "España"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Contact": [
+                    {
+                        "Name": "Pleno del Ayuntamiento de Los Tojos"
+                    },
+                    {
+                        "Telephone": "942706087"
+                    },
+                    {
+                        "Telefax": "942706318"
+                    },
+                    {
+                        "ElectronicMail": "aytolostojos@hotmail.com"
+                    }
+                ]
+            }
+        ]
+    ],
+    "ProcurementProjectLot": [],
+    "ExternalData": [],
+    "AdditionalDocumentReference": [],
+    "LegalDocumentReference": [
+        [
+            {
+                "ID": "PCAP BARCENA MAYOR DEFINITIVO.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=nDsce9J7oabSAEFjc7qv%2BRBg38otB/arDjkGgYExdk49Vrr2LgN3iFc6R6SZ/uxoGw86ISv/IvSQcjNZ8DsYlLaIiI9ziM3/i0zHmsZt0ozVTD3T98KC0nSgQFM0q%2B5s&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "gK7lEDeZD/cR27VG+uVrbkZwGD0="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TechnicalDocumentReference": [
+        [
+            {
+                "ID": "PROYECTO BARCENA MAYOR.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=WlhG9FQ5YZQi85uPyKGOpL7SqT/YSIMC0EZt6%2B72qPLGBBCdG2LaPMG1m7h/u4iRBr1fqhuZ/pBwdCCg6Y7BN9OsPI52B0nKuw7gUeRE5RZt/o8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "XsPT/HB2++GslGOO4zMCatS3tuQ="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderSubmissionDeadlinePeriod": [
+        [
+            {
+                "EndDate": "2025-11-03"
+            },
+            {
+                "EndTime": "23:59:00"
+            }
+        ]
+    ]
+}

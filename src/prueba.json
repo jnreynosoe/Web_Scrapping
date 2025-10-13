@@ -1,0 +1,319 @@
+{'AdditionalDocumentReference': [],
+ 'ContractFolderStatus': [[{'ContractFolderID': '2025/SP03038000/00003209E'},
+                           {'ContractFolderStatusCode': 'RES'},
+                           {'LocatedContractingParty': [{'ContractingPartyTypeCode': '1'},
+                                                        {'ActivityCode': '2'},
+                                                        {'BuyerProfileURIID': 'https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=jA9g6LUYR3E%3D'},
+                                                        {'Party': [{'WebsiteURI': 'https://contrataciondelestado.es'},
+                                                                   {'PartyIdentification': [{'ID': 'EA0002979'}]},
+                                                                   {'PartyIdentification': [{'ID': 'S2800475B'}]},
+                                                                   {'PartyIdentification': [{'ID': '10000140000730'}]},
+                                                                   {'PartyName': [{'Name': 'Jefatura '
+                                                                                           'de '
+                                                                                           'la '
+                                                                                           'Sección '
+                                                                                           'de '
+                                                                                           'Asuntos '
+                                                                                           'Económicos '
+                                                                                           'de '
+                                                                                           'la '
+                                                                                           'Unidad '
+                                                                                           'Militar '
+                                                                                           'de '
+                                                                                           'Emergencias'}]},
+                                                                   {'PostalAddress': [{'CityName': 'Torrejón '
+                                                                                                   'de '
+                                                                                                   'Ardoz, '
+                                                                                                   'Madrid'},
+                                                                                      {'PostalZone': '28850'},
+                                                                                      {'AddressLine': [{'Line': 'A-2, '
+                                                                                                                'Km '
+                                                                                                                '22'}]},
+                                                                                      {'Country': [{'IdentificationCode': 'ES'},
+                                                                                                   {'Name': 'España'}]}]},
+                                                                   {'Contact': [{'Name': 'Jefatura '
+                                                                                         'de '
+                                                                                         'la '
+                                                                                         'Sección '
+                                                                                         'de '
+                                                                                         'Asuntos '
+                                                                                         'Económicos '
+                                                                                         'de '
+                                                                                         'la '
+                                                                                         'Unidad '
+                                                                                         'Militar '
+                                                                                         'de '
+                                                                                         'Emergencias'},
+                                                                                {'Telephone': '917487157'},
+                                                                                {'Telefax': '917487130'},
+                                                                                {'ElectronicMail': 'ume_sae@oc.mde.es'}]}]},
+                                                        {'ParentLocatedParty': [{'PartyName': [{'Name': 'Sae '
+                                                                                                        'de '
+                                                                                                        'la '
+                                                                                                        'Unidad '
+                                                                                                        'Militar '
+                                                                                                        'de '
+                                                                                                        'Emergencias'}]},
+                                                                                {'ParentLocatedParty': [{'PartyIdentification': [{'ID': 'E00116001'}]},
+                                                                                                        {'PartyName': [{'Name': 'Secretaría '
+                                                                                                                                'de '
+                                                                                                                                'Estado '
+                                                                                                                                'de '
+                                                                                                                                'Defensa'}]},
+                                                                                                        {'ParentLocatedParty': [{'PartyIdentification': [{'ID': 'E00003301'}]},
+                                                                                                                                {'PartyName': [{'Name': 'Ministerio '
+                                                                                                                                                        'de '
+                                                                                                                                                        'Defensa'}]},
+                                                                                                                                {'ParentLocatedParty': [{'PartyIdentification': [{'ID': 'EA9999999'}]},
+                                                                                                                                                        {'PartyName': [{'Name': 'ADMINISTRACIÓN '
+                                                                                                                                                                                'GENERAL '
+                                                                                                                                                                                'DEL '
+                                                                                                                                                                                'ESTADO'}]},
+                                                                                                                                                        {'ParentLocatedParty': [{'PartyName': [{'Name': 'Sector '
+                                                                                                                                                                                                        'Público'}]}]}]}]}]}]}]},
+                           {'ProcurementProject': [{'Name': 'Construcción de '
+                                                            'un rocódromo para '
+                                                            'el BIEM IV en la '
+                                                            'Base Aérea de '
+                                                            'Zaragoza.'},
+                                                   {'TypeCode': '1'},
+                                                   {'SubTypeCode': '2'},
+                                                   {'MixContractIndicator': 'false'},
+                                                   {'BudgetAmount': [{'EstimatedOverallContractAmount': '65000'},
+                                                                     {'TotalAmount': '78650'},
+                                                                     {'TaxExclusiveAmount': '65000'}]},
+                                                   {'RequiredCommodityClassification': [{'ItemClassificationCode': '37423000'}]},
+                                                   {'RealizedLocation': [{'CountrySubentity': 'Zaragoza'},
+                                                                         {'CountrySubentityCode': 'ES243'},
+                                                                         {'Address': [{'Country': [{'IdentificationCode': 'ES'},
+                                                                                                   {'Name': 'España'}]}]}]},
+                                                   {'PlannedPeriod': [{'StartDate': '2025-09-30'},
+                                                                      {'EndDate': '2025-12-15'}]}]},
+                           {'TenderResult': [{'ResultCode': '9'},
+                                             {'Description': 'Oferta más '
+                                                             'ventajosa'},
+                                             {'AwardDate': '2025-10-08'},
+                                             {'ReceivedTenderQuantity': '1'},
+                                             {'LowerTenderAmount': '64900'},
+                                             {'HigherTenderAmount': '64900'},
+                                             {'StartDate': '2025-10-09'},
+                                             {'SMEsReceivedTenderQuantity': '1'},
+                                             {'SMEAwardedIndicator': 'true'},
+                                             {'Contract': [{'ID': '3209E/25'},
+                                                           {'IssueDate': '2025-10-09'}]},
+                                             {'WinningParty': [{'PartyIdentification': [{'ID': 'B93520856'}]},
+                                                               {'PartyName': [{'Name': 'SHAPERWALLS '
+                                                                                       'S.L'}]},
+                                                               {'PhysicalLocation': [{'CountrySubentityCode': 'ES617'},
+                                                                                     {'Address': [{'CityName': 'Campillos'},
+                                                                                                  {'PostalZone': '29320'},
+                                                                                                  {'Country': [{'IdentificationCode': 'ES'}]}]}]}]},
+                                             {'AwardedTenderedProject': [{'LegalMonetaryTotal': [{'TaxExclusiveAmount': '64900'},
+                                                                                                 {'PayableAmount': '78592'}]}]}]},
+                           {'TenderingTerms': [{'RequiredCurriculaIndicator': 'false'},
+                                               {'VariantConstraintIndicator': 'false'},
+                                               {'FundingProgramCode': 'NO-EU'},
+                                               {'ProcurementNationalLegislationCode': '3'},
+                                               {'ReceivedAppealQuantity': '0'},
+                                               {'ProcurementLegislationDocumentReference': [{'ID': 'N/A'}]},
+                                               {'TendererQualificationRequest': [{'SpecificTendererRequirement': [{'RequirementTypeCode': '1'},
+                                                                                                                  {'Description': 'Capacidad '
+                                                                                                                                  'de '
+                                                                                                                                  'obrar'}]}]},
+                                               {'AwardingTerms': [{'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                                                        {'Description': 'C1.Precio'},
+                                                                                        {'AwardingCriteriaSubTypeCode': '1'},
+                                                                                        {'WeightNumeric': '60'}]},
+                                                                  {'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                                                        {'Description': 'C3. '
+                                                                                                        'Rapidez '
+                                                                                                        'en '
+                                                                                                        'la '
+                                                                                                        'respuesta '
+                                                                                                        'en '
+                                                                                                        'el '
+                                                                                                        'mantenimiento '
+                                                                                                        'y '
+                                                                                                        'asistencia '
+                                                                                                        'técnica '
+                                                                                                        'y '
+                                                                                                        'en '
+                                                                                                        'la '
+                                                                                                        'solución '
+                                                                                                        'de '
+                                                                                                        'la '
+                                                                                                        'incidencia.'},
+                                                                                        {'AwardingCriteriaSubTypeCode': '2'},
+                                                                                        {'WeightNumeric': '5'}]},
+                                                                  {'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                                                        {'Description': 'C2.Aumento '
+                                                                                                        'de '
+                                                                                                        'años '
+                                                                                                        'de '
+                                                                                                        'garantia.'},
+                                                                                        {'AwardingCriteriaSubTypeCode': '2'},
+                                                                                        {'WeightNumeric': '20'}]},
+                                                                  {'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                                                        {'Description': 'C4.Rapidez '
+                                                                                                        'en '
+                                                                                                        'la '
+                                                                                                        'solución '
+                                                                                                        'completa '
+                                                                                                        'de '
+                                                                                                        'la '
+                                                                                                        'incidencia.'},
+                                                                                        {'AwardingCriteriaSubTypeCode': '2'},
+                                                                                        {'WeightNumeric': '15'}]}]},
+                                               {'TenderRecipientParty': [{'EndpointID': 'https://contrataciondelestado.es'}]},
+                                               {'Language': [{'ID': 'es'}]}]},
+                           {'TenderingProcess': [{'ProcedureCode': '9'},
+                                                 {'UrgencyCode': '1'},
+                                                 {'ContractingSystemCode': '0'},
+                                                 {'SubmissionMethodCode': '1'},
+                                                 {'OverThresholdIndicator': 'false'},
+                                                 {'TenderSubmissionDeadlinePeriod': [{'EndDate': '2025-09-15'},
+                                                                                     {'EndTime': '14:00:00'}]},
+                                                 {'AuctionTerms': [{'AuctionConstraintIndicator': 'false'}]}]},
+                           {'LegalDocumentReference': [{'ID': 'PCAP 3209.pdf'},
+                                                       {'Attachment': [{'ExternalReference': [{'URI': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=RQi69/AoxFqJlkh2Zcso7C67Qa7Uqdc/F1UkGuAymYceSW5uFM1s2g5rezJvMIgSEcPtYuFh4/BCTWeHP1myDZ9QOZhMHCHdHIMA1l%2BxpreCx2e6p7hqtlp2aFupgHMr&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D'},
+                                                                                              {'DocumentHash': 'R9+73Z/+J78QPqDmCLAWsjdP75Q='}]}]}]},
+                           {'TechnicalDocumentReference': [{'ID': '05 PPT '
+                                                                  'ROCODROMO '
+                                                                  'BIEM '
+                                                                  'IV.pdf'},
+                                                           {'Attachment': [{'ExternalReference': [{'URI': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=52n%2BKdKGhpZdjZFOYzZba6hNfethHkjqC%2BwXy9Z6qSAn0vxoQCE%2BesAC%2BdmMPgS7FnDzPlZ3nrsnb5FTYQ13lrOIGJZn5YhyOaLOrmmqdVI//q7NB2iMZvNyf0xrJmjt&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D'},
+                                                                                                  {'DocumentHash': 'b/nnbXqHxUMVwUtA46ms5hzsySI='}]}]}]},
+                           {'ValidNoticeInfo': [{'NoticeTypeCode': 'DOC_CAN_ADJ'},
+                                                {'AdditionalPublicationStatus': [{'PublicationMediaName': 'Perfil '
+                                                                                                          'del '
+                                                                                                          'contratante'},
+                                                                                 {'AdditionalPublicationDocumentReference': [{'IssueDate': '2025-10-08'}]}]}]},
+                           {'ValidNoticeInfo': [{'NoticeTypeCode': 'DOC_CD'},
+                                                {'AdditionalPublicationStatus': [{'PublicationMediaName': 'Perfil '
+                                                                                                          'del '
+                                                                                                          'contratante'},
+                                                                                 {'AdditionalPublicationDocumentReference': [{'IssueDate': '2025-08-29'}]}]}]},
+                           {'ValidNoticeInfo': [{'NoticeTypeCode': 'DOC_CN'},
+                                                {'AdditionalPublicationStatus': [{'PublicationMediaName': 'Perfil '
+                                                                                                          'del '
+                                                                                                          'contratante'},
+                                                                                 {'AdditionalPublicationDocumentReference': [{'IssueDate': '2025-08-29'}]}]}]},
+                           {'ValidNoticeInfo': [{'NoticeTypeCode': 'DOC_FORM'},
+                                                {'AdditionalPublicationStatus': [{'PublicationMediaName': 'Perfil '
+                                                                                                          'del '
+                                                                                                          'contratante'},
+                                                                                 {'AdditionalPublicationDocumentReference': [{'IssueDate': '2025-10-09'}]},
+                                                                                 {'AdditionalPublicationDocumentReference': [{'DocumentTypeCode': 'ACTA_FORM'},
+                                                                                                                             {'Attachment': [{'ExternalReference': [{'URI': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=mRH5h60DEpE6bt9VelHRGPMmeQFP/feyZNAH7snJWpfXnxY97UkzeziW1KKD9EVW%2BPKR2vpB3aYh%2BWumLdZu0YBCCwodK5xh3/9dzV82BUf6CYyL7SIrUOBFfNf52ZqA&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D'},
+                                                                                                                                                                    {'FileName': '7 '
+                                                                                                                                                                                 '1 '
+                                                                                                                                                                                 'CONTRATO '
+                                                                                                                                                                                 '3209.PDF'}]}]}]}]}]}]],
+ 'ExternalData': [],
+ 'ExternalReference': [[{'URI': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=RQi69/AoxFqJlkh2Zcso7C67Qa7Uqdc/F1UkGuAymYceSW5uFM1s2g5rezJvMIgSEcPtYuFh4/BCTWeHP1myDZ9QOZhMHCHdHIMA1l%2BxpreCx2e6p7hqtlp2aFupgHMr&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D'},
+                        {'DocumentHash': 'R9+73Z/+J78QPqDmCLAWsjdP75Q='}],
+                       [{'URI': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=52n%2BKdKGhpZdjZFOYzZba6hNfethHkjqC%2BwXy9Z6qSAn0vxoQCE%2BesAC%2BdmMPgS7FnDzPlZ3nrsnb5FTYQ13lrOIGJZn5YhyOaLOrmmqdVI//q7NB2iMZvNyf0xrJmjt&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D'},
+                        {'DocumentHash': 'b/nnbXqHxUMVwUtA46ms5hzsySI='}],
+                       [{'URI': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=mRH5h60DEpE6bt9VelHRGPMmeQFP/feyZNAH7snJWpfXnxY97UkzeziW1KKD9EVW%2BPKR2vpB3aYh%2BWumLdZu0YBCCwodK5xh3/9dzV82BUf6CYyL7SIrUOBFfNf52ZqA&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D'},
+                        {'FileName': '7 1 CONTRATO 3209.PDF'}]],
+ 'LegalDocumentReference': [[{'ID': 'PCAP 3209.pdf'},
+                             {'Attachment': [{'ExternalReference': [{'URI': 'https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=RQi69/AoxFqJlkh2Zcso7C67Qa7Uqdc/F1UkGuAymYceSW5uFM1s2g5rezJvMIgSEcPtYuFh4/BCTWeHP1myDZ9QOZhMHCHdHIMA1l%2BxpreCx2e6p7hqtlp2aFupgHMr&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D'},
+                                                                    {'DocumentHash': 'R9+73Z/+J78QPqDmCLAWsjdP75Q='}]}]}]],
+ 'Party': [[{'WebsiteURI': 'https://contrataciondelestado.es'},
+            {'PartyIdentification': [{'ID': 'EA0002979'}]},
+            {'PartyIdentification': [{'ID': 'S2800475B'}]},
+            {'PartyIdentification': [{'ID': '10000140000730'}]},
+            {'PartyName': [{'Name': 'Jefatura de la Sección de Asuntos '
+                                    'Económicos de la Unidad Militar de '
+                                    'Emergencias'}]},
+            {'PostalAddress': [{'CityName': 'Torrejón de Ardoz, Madrid'},
+                               {'PostalZone': '28850'},
+                               {'AddressLine': [{'Line': 'A-2, Km 22'}]},
+                               {'Country': [{'IdentificationCode': 'ES'},
+                                            {'Name': 'España'}]}]},
+            {'Contact': [{'Name': 'Jefatura de la Sección de Asuntos '
+                                  'Económicos de la Unidad Militar de '
+                                  'Emergencias'},
+                         {'Telephone': '917487157'},
+                         {'Telefax': '917487130'},
+                         {'ElectronicMail': 'ume_sae@oc.mde.es'}]}]],
+ 'ProcurementProject': [[{'Name': 'Construcción de un rocódromo para el BIEM '
+                                  'IV en la Base Aérea de Zaragoza.'},
+                         {'TypeCode': '1'},
+                         {'SubTypeCode': '2'},
+                         {'MixContractIndicator': 'false'},
+                         {'BudgetAmount': [{'EstimatedOverallContractAmount': '65000'},
+                                           {'TotalAmount': '78650'},
+                                           {'TaxExclusiveAmount': '65000'}]},
+                         {'RequiredCommodityClassification': [{'ItemClassificationCode': '37423000'}]},
+                         {'RealizedLocation': [{'CountrySubentity': 'Zaragoza'},
+                                               {'CountrySubentityCode': 'ES243'},
+                                               {'Address': [{'Country': [{'IdentificationCode': 'ES'},
+                                                                         {'Name': 'España'}]}]}]},
+                         {'PlannedPeriod': [{'StartDate': '2025-09-30'},
+                                            {'EndDate': '2025-12-15'}]}]],
+ 'ProcurementProjectLot': [],
+ 'RequiredFinancialGuarantee': [],
+ 'TendererQualificationRequest': [[{'SpecificTendererRequirement': [{'RequirementTypeCode': '1'},
+                                                                    {'Description': 'Capacidad '
+                                                                                    'de '
+                                                                                    'obrar'}]}]],
+ 'TenderingTerms': [[{'RequiredCurriculaIndicator': 'false'},
+                     {'VariantConstraintIndicator': 'false'},
+                     {'FundingProgramCode': 'NO-EU'},
+                     {'ProcurementNationalLegislationCode': '3'},
+                     {'ReceivedAppealQuantity': '0'},
+                     {'ProcurementLegislationDocumentReference': [{'ID': 'N/A'}]},
+                     {'TendererQualificationRequest': [{'SpecificTendererRequirement': [{'RequirementTypeCode': '1'},
+                                                                                        {'Description': 'Capacidad '
+                                                                                                        'de '
+                                                                                                        'obrar'}]}]},
+                     {'AwardingTerms': [{'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                              {'Description': 'C1.Precio'},
+                                                              {'AwardingCriteriaSubTypeCode': '1'},
+                                                              {'WeightNumeric': '60'}]},
+                                        {'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                              {'Description': 'C3. '
+                                                                              'Rapidez '
+                                                                              'en '
+                                                                              'la '
+                                                                              'respuesta '
+                                                                              'en '
+                                                                              'el '
+                                                                              'mantenimiento '
+                                                                              'y '
+                                                                              'asistencia '
+                                                                              'técnica '
+                                                                              'y '
+                                                                              'en '
+                                                                              'la '
+                                                                              'solución '
+                                                                              'de '
+                                                                              'la '
+                                                                              'incidencia.'},
+                                                              {'AwardingCriteriaSubTypeCode': '2'},
+                                                              {'WeightNumeric': '5'}]},
+                                        {'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                              {'Description': 'C2.Aumento '
+                                                                              'de '
+                                                                              'años '
+                                                                              'de '
+                                                                              'garantia.'},
+                                                              {'AwardingCriteriaSubTypeCode': '2'},
+                                                              {'WeightNumeric': '20'}]},
+                                        {'AwardingCriteria': [{'AwardingCriteriaTypeCode': 'OBJ'},
+                                                              {'Description': 'C4.Rapidez '
+                                                                              'en '
+                                                                              'la '
+                                                                              'solución '
+                                                                              'completa '
+                                                                              'de '
+                                                                              'la '
+                                                                              'incidencia.'},
+                                                              {'AwardingCriteriaSubTypeCode': '2'},
+                                                              {'WeightNumeric': '15'}]}]},
+                     {'TenderRecipientParty': [{'EndpointID': 'https://contrataciondelestado.es'}]},
+                     {'Language': [{'ID': 'es'}]}]],
+ 'summary': ['Id licitación: 2025/SP03038000/00003209E; Órgano de '
+             'Contratación: Jefatura de la Sección de Asuntos Económicos de la '
+             'Unidad Militar de Emergencias; Importe: 65000 EUR; Estado: RES']}

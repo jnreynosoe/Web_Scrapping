@@ -1,0 +1,1299 @@
+{
+    "summary": [
+        "Id licitación: 276/2025; Órgano de Contratación: Alcaldía del Ayuntamiento de Almadrones; Importe: 99480 EUR; Estado: PUB"
+    ],
+    "updated": [
+        "2025-10-12T08:58:37.561+02:00"
+    ],
+    "AwardingTerms": [
+        [
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "MEJORAS"
+                    },
+                    {
+                        "Note": "Conforme a lo dispuesto por la cláusula 17.2 del PCAP, cumplimentando el ANEXO II MODELO DE PROPOSICIÓN ECONÓMICA del PCAP de uso obligatorio (apartado mejoras)"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "2"
+                    },
+                    {
+                        "WeightNumeric": "10"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "PRECIO"
+                    },
+                    {
+                        "Note": "Conforme a lo dispuesto por la cláusula 17.2 del PCAP, cumplimentando el ANEXO II MODELO DE PROPOSICIÓN ECONÓMICA del PCAP de uso obligatorio."
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "1"
+                    },
+                    {
+                        "WeightNumeric": "60"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "SUBJ"
+                    },
+                    {
+                        "Description": "CALIDAD DE LA OFERTA"
+                    },
+                    {
+                        "Note": "Conforme a lo dispuesto por la cláusula 17.1 del PCAP, y lo regulado en el PPT, aportando además infografías de la propuesta, como requisito éste obligatorio como condición de exclusión en el procedimiento."
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "99"
+                    },
+                    {
+                        "WeightNumeric": "30"
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderingTerms": [
+        [
+            {
+                "RequiredCurriculaIndicator": "false"
+            },
+            {
+                "VariantConstraintIndicator": "false"
+            },
+            {
+                "PriceRevisionFormulaDescription": "NO"
+            },
+            {
+                "FundingProgramCode": "NO-EU"
+            },
+            {
+                "ProcurementNationalLegislationCode": "3"
+            },
+            {
+                "RequiredFinancialGuarantee": [
+                    {
+                        "GuaranteeTypeCode": "2"
+                    },
+                    {
+                        "AmountRate": "5"
+                    }
+                ]
+            },
+            {
+                "RequiredFinancialGuarantee": [
+                    {
+                        "GuaranteeTypeCode": "3"
+                    },
+                    {
+                        "AmountRate": "5"
+                    }
+                ]
+            },
+            {
+                "ProcurementLegislationDocumentReference": [
+                    {
+                        "ID": "2014/24/EU"
+                    }
+                ]
+            },
+            {
+                "TendererQualificationRequest": [
+                    {
+                        "TechnicalEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "OXR-MEDIOS"
+                            },
+                            {
+                                "Description": "Conforme a lo dispuesto por la cláusula 11.2.1.c) del PCAP, cumplimentando el MODELO ANEXO I DECLARACIÓN RESPONSABLE del PCAP de uso obligatorio."
+                            }
+                        ]
+                    },
+                    {
+                        "TechnicalEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "XXR-SUBCONT"
+                            },
+                            {
+                                "Description": "Conforme a lo dispuesto por la cláusula 11.2.1.d) del PCAP, cumplimentando el MODELO ANEXO I DECLARACIÓN RESPONSABLE del PCAP de uso obligatorio."
+                            }
+                        ]
+                    },
+                    {
+                        "FinancialEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "6"
+                            },
+                            {
+                                "Description": "Conforme a la cláusula 11.2.1.b) del PCAP"
+                            }
+                        ]
+                    },
+                    {
+                        "FinancialEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "4"
+                            },
+                            {
+                                "Description": "Conforme a la cláusula 11.2.1.a) del PCAP"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "9"
+                            },
+                            {
+                                "Description": "Para las empresas extranjeras, declaración de sometimiento a la legislación española."
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "4"
+                            },
+                            {
+                                "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "2"
+                            },
+                            {
+                                "Description": "No prohibición para contratar"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "13"
+                            },
+                            {
+                                "Description": "Declaración sobre promoción e inserción laboral de personas en situación de exclusión social"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "1"
+                            },
+                            {
+                                "Description": "Capacidad de obrar"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "12"
+                            },
+                            {
+                                "Description": "Declaración sobre personas con discapacidad"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "5"
+                            },
+                            {
+                                "Description": "Cumplimiento con las obligaciones tributarias"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ContractExecutionRequirement": [
+                    {
+                        "Name": "Consideraciones de tipo social"
+                    },
+                    {
+                        "ExecutionRequirementCode": "2"
+                    },
+                    {
+                        "Description": "Garantizar la seguridad y la protección de la seguridad e higiene en el lugar de trabajo, aportando un Certificado por entidad homologada del control de calidad de la instalación y desinstalación realizada para cada uno de los eventos programados, y certificaciones de la gestión de los residuos generados con objeto del cumplimiento del contrato."
+                    }
+                ]
+            },
+            {
+                "AwardingTerms": [
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "MEJORAS"
+                            },
+                            {
+                                "Note": "Conforme a lo dispuesto por la cláusula 17.2 del PCAP, cumplimentando el ANEXO II MODELO DE PROPOSICIÓN ECONÓMICA del PCAP de uso obligatorio (apartado mejoras)"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "2"
+                            },
+                            {
+                                "WeightNumeric": "10"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "PRECIO"
+                            },
+                            {
+                                "Note": "Conforme a lo dispuesto por la cláusula 17.2 del PCAP, cumplimentando el ANEXO II MODELO DE PROPOSICIÓN ECONÓMICA del PCAP de uso obligatorio."
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "1"
+                            },
+                            {
+                                "WeightNumeric": "60"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "SUBJ"
+                            },
+                            {
+                                "Description": "CALIDAD DE LA OFERTA"
+                            },
+                            {
+                                "Note": "Conforme a lo dispuesto por la cláusula 17.1 del PCAP, y lo regulado en el PPT, aportando además infografías de la propuesta, como requisito éste obligatorio como condición de exclusión en el procedimiento."
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "99"
+                            },
+                            {
+                                "WeightNumeric": "30"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderRecipientParty": [
+                    {
+                        "EndpointID": "https://contrataciondelestado.es"
+                    }
+                ]
+            },
+            {
+                "Language": [
+                    {
+                        "ID": "es"
+                    }
+                ]
+            }
+        ]
+    ],
+    "RequiredFinancialGuarantee": [
+        [
+            {
+                "GuaranteeTypeCode": "2"
+            },
+            {
+                "AmountRate": "5"
+            }
+        ],
+        [
+            {
+                "GuaranteeTypeCode": "3"
+            },
+            {
+                "AmountRate": "5"
+            }
+        ]
+    ],
+    "ContractFolderStatus": [
+        [
+            {
+                "ContractFolderID": "276/2025"
+            },
+            {
+                "ContractFolderStatusCode": "PUB"
+            },
+            {
+                "LocatedContractingParty": [
+                    {
+                        "ContractingPartyTypeCode": "3"
+                    },
+                    {
+                        "ActivityCode": "1"
+                    },
+                    {
+                        "BuyerProfileURIID": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=HaCI2bXIYUyXQV0WE7lYPw%3D%3D"
+                    },
+                    {
+                        "Party": [
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "L01190208"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "P1902400I"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "31338270177587"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Alcaldía del Ayuntamiento de Almadrones"
+                                    }
+                                ]
+                            },
+                            {
+                                "PostalAddress": [
+                                    {
+                                        "CityName": "Almadrones"
+                                    },
+                                    {
+                                        "PostalZone": "19490"
+                                    },
+                                    {
+                                        "AddressLine": [
+                                            {
+                                                "Line": "Plaza María Cristina, 1"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "Contact": [
+                                    {
+                                        "Name": "Alcaldía del Ayuntamiento de Almadrones"
+                                    },
+                                    {
+                                        "Telephone": "949285594"
+                                    },
+                                    {
+                                        "ElectronicMail": "almadrones.ayuntamiento@gmail.com"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ParentLocatedParty": [
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Almadrones"
+                                    }
+                                ]
+                            },
+                            {
+                                "ParentLocatedParty": [
+                                    {
+                                        "PartyName": [
+                                            {
+                                                "Name": "Ayuntamientos"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "ParentLocatedParty": [
+                                            {
+                                                "PartyName": [
+                                                    {
+                                                        "Name": "Guadalajara"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "ParentLocatedParty": [
+                                                    {
+                                                        "PartyName": [
+                                                            {
+                                                                "Name": "Castilla La Mancha"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "ParentLocatedParty": [
+                                                            {
+                                                                "PartyName": [
+                                                                    {
+                                                                        "Name": "ENTIDADES LOCALES"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "ParentLocatedParty": [
+                                                                    {
+                                                                        "PartyName": [
+                                                                            {
+                                                                                "Name": "Sector Público"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ProcurementProject": [
+                    {
+                        "Name": "Suministro de iluminación ornamental navideña del municipio de Almadrones"
+                    },
+                    {
+                        "TypeCode": "1"
+                    },
+                    {
+                        "SubTypeCode": "1"
+                    },
+                    {
+                        "MixContractIndicator": "false"
+                    },
+                    {
+                        "BudgetAmount": [
+                            {
+                                "EstimatedOverallContractAmount": "99480"
+                            },
+                            {
+                                "TotalAmount": "120370.8"
+                            },
+                            {
+                                "TaxExclusiveAmount": "99480"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "31520000"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "31527200"
+                            }
+                        ]
+                    },
+                    {
+                        "RealizedLocation": [
+                            {
+                                "CountrySubentity": "Guadalajara"
+                            },
+                            {
+                                "CountrySubentityCode": "ES424"
+                            },
+                            {
+                                "Address": [
+                                    {
+                                        "CityName": "Almadrones"
+                                    },
+                                    {
+                                        "PostalZone": "19490"
+                                    },
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "PlannedPeriod": [
+                            {
+                                "DurationMeasure": "4"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingTerms": [
+                    {
+                        "RequiredCurriculaIndicator": "false"
+                    },
+                    {
+                        "VariantConstraintIndicator": "false"
+                    },
+                    {
+                        "PriceRevisionFormulaDescription": "NO"
+                    },
+                    {
+                        "FundingProgramCode": "NO-EU"
+                    },
+                    {
+                        "ProcurementNationalLegislationCode": "3"
+                    },
+                    {
+                        "RequiredFinancialGuarantee": [
+                            {
+                                "GuaranteeTypeCode": "2"
+                            },
+                            {
+                                "AmountRate": "5"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredFinancialGuarantee": [
+                            {
+                                "GuaranteeTypeCode": "3"
+                            },
+                            {
+                                "AmountRate": "5"
+                            }
+                        ]
+                    },
+                    {
+                        "ProcurementLegislationDocumentReference": [
+                            {
+                                "ID": "2014/24/EU"
+                            }
+                        ]
+                    },
+                    {
+                        "TendererQualificationRequest": [
+                            {
+                                "TechnicalEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "OXR-MEDIOS"
+                                    },
+                                    {
+                                        "Description": "Conforme a lo dispuesto por la cláusula 11.2.1.c) del PCAP, cumplimentando el MODELO ANEXO I DECLARACIÓN RESPONSABLE del PCAP de uso obligatorio."
+                                    }
+                                ]
+                            },
+                            {
+                                "TechnicalEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "XXR-SUBCONT"
+                                    },
+                                    {
+                                        "Description": "Conforme a lo dispuesto por la cláusula 11.2.1.d) del PCAP, cumplimentando el MODELO ANEXO I DECLARACIÓN RESPONSABLE del PCAP de uso obligatorio."
+                                    }
+                                ]
+                            },
+                            {
+                                "FinancialEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "6"
+                                    },
+                                    {
+                                        "Description": "Conforme a la cláusula 11.2.1.b) del PCAP"
+                                    }
+                                ]
+                            },
+                            {
+                                "FinancialEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "4"
+                                    },
+                                    {
+                                        "Description": "Conforme a la cláusula 11.2.1.a) del PCAP"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "9"
+                                    },
+                                    {
+                                        "Description": "Para las empresas extranjeras, declaración de sometimiento a la legislación española."
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "4"
+                                    },
+                                    {
+                                        "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "2"
+                                    },
+                                    {
+                                        "Description": "No prohibición para contratar"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "13"
+                                    },
+                                    {
+                                        "Description": "Declaración sobre promoción e inserción laboral de personas en situación de exclusión social"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "1"
+                                    },
+                                    {
+                                        "Description": "Capacidad de obrar"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "12"
+                                    },
+                                    {
+                                        "Description": "Declaración sobre personas con discapacidad"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "5"
+                                    },
+                                    {
+                                        "Description": "Cumplimiento con las obligaciones tributarias"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ContractExecutionRequirement": [
+                            {
+                                "Name": "Consideraciones de tipo social"
+                            },
+                            {
+                                "ExecutionRequirementCode": "2"
+                            },
+                            {
+                                "Description": "Garantizar la seguridad y la protección de la seguridad e higiene en el lugar de trabajo, aportando un Certificado por entidad homologada del control de calidad de la instalación y desinstalación realizada para cada uno de los eventos programados, y certificaciones de la gestión de los residuos generados con objeto del cumplimiento del contrato."
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingTerms": [
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "MEJORAS"
+                                    },
+                                    {
+                                        "Note": "Conforme a lo dispuesto por la cláusula 17.2 del PCAP, cumplimentando el ANEXO II MODELO DE PROPOSICIÓN ECONÓMICA del PCAP de uso obligatorio (apartado mejoras)"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "2"
+                                    },
+                                    {
+                                        "WeightNumeric": "10"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "PRECIO"
+                                    },
+                                    {
+                                        "Note": "Conforme a lo dispuesto por la cláusula 17.2 del PCAP, cumplimentando el ANEXO II MODELO DE PROPOSICIÓN ECONÓMICA del PCAP de uso obligatorio."
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "1"
+                                    },
+                                    {
+                                        "WeightNumeric": "60"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "SUBJ"
+                                    },
+                                    {
+                                        "Description": "CALIDAD DE LA OFERTA"
+                                    },
+                                    {
+                                        "Note": "Conforme a lo dispuesto por la cláusula 17.1 del PCAP, y lo regulado en el PPT, aportando además infografías de la propuesta, como requisito éste obligatorio como condición de exclusión en el procedimiento."
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "99"
+                                    },
+                                    {
+                                        "WeightNumeric": "30"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "TenderRecipientParty": [
+                            {
+                                "EndpointID": "https://contrataciondelestado.es"
+                            }
+                        ]
+                    },
+                    {
+                        "Language": [
+                            {
+                                "ID": "es"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingProcess": [
+                    {
+                        "ProcedureCode": "1"
+                    },
+                    {
+                        "UrgencyCode": "1"
+                    },
+                    {
+                        "ContractingSystemCode": "0"
+                    },
+                    {
+                        "SubmissionMethodCode": "1"
+                    },
+                    {
+                        "OverThresholdIndicator": "false"
+                    },
+                    {
+                        "DocumentAvailabilityPeriod": [
+                            {
+                                "EndDate": "2025-10-27"
+                            },
+                            {
+                                "EndTime": "23:59:00"
+                            }
+                        ]
+                    },
+                    {
+                        "TenderSubmissionDeadlinePeriod": [
+                            {
+                                "EndDate": "2025-10-27"
+                            },
+                            {
+                                "EndTime": "23:59:00"
+                            },
+                            {
+                                "Description": "Licitación para el suministro de la iluminación navideña de Almadrones"
+                            }
+                        ]
+                    },
+                    {
+                        "AuctionTerms": [
+                            {
+                                "AuctionConstraintIndicator": "false"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "LegalDocumentReference": [
+                    {
+                        "ID": "ALM PCAP Cto suministro Iluminacion Navidad PPT rectif dlg.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=gjqCwZ4tHp0WVvH5KpL9fhzI5w9F8VVBdAecCw/eurgAdTteryY%2BkAn5PeJ19yMkrcokjELh78X1QE%2Bvghuacac6vnyQ0/ojCh4ZSpB5dl1t/o8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "Xs2NuAuZNuWQsFp0Kp7nLhtxgW8="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TechnicalDocumentReference": [
+                    {
+                        "ID": "ALM PPT ILUMINACION ORNAMENTAL NAVIDAD V2F.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=crkE1ZsYSyqP618rpJFIsXTIhO5UGJe5pc3mTo/nyDqc2WKZ6%2BQgz8v/shvIv9gU9cNKDtQVCN/Ot9Nmy6r4cOxHBwcdMilc24KCEYUcefwZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "o8zmDaKmZxZrZT2wLALEbFDZut0="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CD"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CN"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TendererQualificationRequest": [
+        [
+            {
+                "TechnicalEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "OXR-MEDIOS"
+                    },
+                    {
+                        "Description": "Conforme a lo dispuesto por la cláusula 11.2.1.c) del PCAP, cumplimentando el MODELO ANEXO I DECLARACIÓN RESPONSABLE del PCAP de uso obligatorio."
+                    }
+                ]
+            },
+            {
+                "TechnicalEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "XXR-SUBCONT"
+                    },
+                    {
+                        "Description": "Conforme a lo dispuesto por la cláusula 11.2.1.d) del PCAP, cumplimentando el MODELO ANEXO I DECLARACIÓN RESPONSABLE del PCAP de uso obligatorio."
+                    }
+                ]
+            },
+            {
+                "FinancialEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "6"
+                    },
+                    {
+                        "Description": "Conforme a la cláusula 11.2.1.b) del PCAP"
+                    }
+                ]
+            },
+            {
+                "FinancialEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "4"
+                    },
+                    {
+                        "Description": "Conforme a la cláusula 11.2.1.a) del PCAP"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "9"
+                    },
+                    {
+                        "Description": "Para las empresas extranjeras, declaración de sometimiento a la legislación española."
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "4"
+                    },
+                    {
+                        "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "2"
+                    },
+                    {
+                        "Description": "No prohibición para contratar"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "13"
+                    },
+                    {
+                        "Description": "Declaración sobre promoción e inserción laboral de personas en situación de exclusión social"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "1"
+                    },
+                    {
+                        "Description": "Capacidad de obrar"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "12"
+                    },
+                    {
+                        "Description": "Declaración sobre personas con discapacidad"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "5"
+                    },
+                    {
+                        "Description": "Cumplimiento con las obligaciones tributarias"
+                    }
+                ]
+            }
+        ]
+    ],
+    "ExternalReference": [
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=gjqCwZ4tHp0WVvH5KpL9fhzI5w9F8VVBdAecCw/eurgAdTteryY%2BkAn5PeJ19yMkrcokjELh78X1QE%2Bvghuacac6vnyQ0/ojCh4ZSpB5dl1t/o8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "Xs2NuAuZNuWQsFp0Kp7nLhtxgW8="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=crkE1ZsYSyqP618rpJFIsXTIhO5UGJe5pc3mTo/nyDqc2WKZ6%2BQgz8v/shvIv9gU9cNKDtQVCN/Ot9Nmy6r4cOxHBwcdMilc24KCEYUcefwZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "o8zmDaKmZxZrZT2wLALEbFDZut0="
+            }
+        ]
+    ],
+    "ProcurementProject": [
+        [
+            {
+                "Name": "Suministro de iluminación ornamental navideña del municipio de Almadrones"
+            },
+            {
+                "TypeCode": "1"
+            },
+            {
+                "SubTypeCode": "1"
+            },
+            {
+                "MixContractIndicator": "false"
+            },
+            {
+                "BudgetAmount": [
+                    {
+                        "EstimatedOverallContractAmount": "99480"
+                    },
+                    {
+                        "TotalAmount": "120370.8"
+                    },
+                    {
+                        "TaxExclusiveAmount": "99480"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "31520000"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "31527200"
+                    }
+                ]
+            },
+            {
+                "RealizedLocation": [
+                    {
+                        "CountrySubentity": "Guadalajara"
+                    },
+                    {
+                        "CountrySubentityCode": "ES424"
+                    },
+                    {
+                        "Address": [
+                            {
+                                "CityName": "Almadrones"
+                            },
+                            {
+                                "PostalZone": "19490"
+                            },
+                            {
+                                "Country": [
+                                    {
+                                        "IdentificationCode": "ES"
+                                    },
+                                    {
+                                        "Name": "España"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "PlannedPeriod": [
+                    {
+                        "DurationMeasure": "4"
+                    }
+                ]
+            }
+        ]
+    ],
+    "Party": [
+        [
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "L01190208"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "P1902400I"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "31338270177587"
+                    }
+                ]
+            },
+            {
+                "PartyName": [
+                    {
+                        "Name": "Alcaldía del Ayuntamiento de Almadrones"
+                    }
+                ]
+            },
+            {
+                "PostalAddress": [
+                    {
+                        "CityName": "Almadrones"
+                    },
+                    {
+                        "PostalZone": "19490"
+                    },
+                    {
+                        "AddressLine": [
+                            {
+                                "Line": "Plaza María Cristina, 1"
+                            }
+                        ]
+                    },
+                    {
+                        "Country": [
+                            {
+                                "IdentificationCode": "ES"
+                            },
+                            {
+                                "Name": "España"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Contact": [
+                    {
+                        "Name": "Alcaldía del Ayuntamiento de Almadrones"
+                    },
+                    {
+                        "Telephone": "949285594"
+                    },
+                    {
+                        "ElectronicMail": "almadrones.ayuntamiento@gmail.com"
+                    }
+                ]
+            }
+        ]
+    ],
+    "ProcurementProjectLot": [],
+    "ExternalData": [],
+    "AdditionalDocumentReference": [],
+    "LegalDocumentReference": [
+        [
+            {
+                "ID": "ALM PCAP Cto suministro Iluminacion Navidad PPT rectif dlg.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=gjqCwZ4tHp0WVvH5KpL9fhzI5w9F8VVBdAecCw/eurgAdTteryY%2BkAn5PeJ19yMkrcokjELh78X1QE%2Bvghuacac6vnyQ0/ojCh4ZSpB5dl1t/o8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "Xs2NuAuZNuWQsFp0Kp7nLhtxgW8="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TechnicalDocumentReference": [
+        [
+            {
+                "ID": "ALM PPT ILUMINACION ORNAMENTAL NAVIDAD V2F.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=crkE1ZsYSyqP618rpJFIsXTIhO5UGJe5pc3mTo/nyDqc2WKZ6%2BQgz8v/shvIv9gU9cNKDtQVCN/Ot9Nmy6r4cOxHBwcdMilc24KCEYUcefwZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "o8zmDaKmZxZrZT2wLALEbFDZut0="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderSubmissionDeadlinePeriod": [
+        [
+            {
+                "EndDate": "2025-10-27"
+            },
+            {
+                "EndTime": "23:59:00"
+            },
+            {
+                "Description": "Licitación para el suministro de la iluminación navideña de Almadrones"
+            }
+        ]
+    ]
+}

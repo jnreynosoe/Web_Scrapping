@@ -1,0 +1,1109 @@
+{
+    "summary": [
+        "Id licitación: 13/2025/1121/2025; Órgano de Contratación: Alcaldía del Ayuntamiento de Biescas; Importe: 19228.34 EUR; Estado: PUB"
+    ],
+    "updated": [
+        "2025-10-12T16:43:07.630+02:00"
+    ],
+    "AwardingTerms": [
+        [
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "PRECIO"
+                    },
+                    {
+                        "Note": "Conforme Anexo X PCAP"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "1"
+                    },
+                    {
+                        "WeightNumeric": "80"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "REDUCCIÓN PLAZO DE ENTREGA"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "2"
+                    },
+                    {
+                        "WeightNumeric": "5"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "AMPLIACIÓN PLAZO DE GARANTIA"
+                    },
+                    {
+                        "Note": "Conforme Anexo X PCAP"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "2"
+                    },
+                    {
+                        "WeightNumeric": "15"
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderingTerms": [
+        [
+            {
+                "RequiredCurriculaIndicator": "false"
+            },
+            {
+                "VariantConstraintIndicator": "false"
+            },
+            {
+                "FundingProgramCode": "NO-EU"
+            },
+            {
+                "ProcurementNationalLegislationCode": "3"
+            },
+            {
+                "RequiredFinancialGuarantee": [
+                    {
+                        "GuaranteeTypeCode": "2"
+                    },
+                    {
+                        "AmountRate": "5"
+                    }
+                ]
+            },
+            {
+                "ProcurementLegislationDocumentReference": [
+                    {
+                        "ID": "N/A"
+                    }
+                ]
+            },
+            {
+                "TendererQualificationRequest": [
+                    {
+                        "TechnicalEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "OSR-TECH"
+                            },
+                            {
+                                "Description": "Conforme Anexo V PCAP"
+                            }
+                        ]
+                    },
+                    {
+                        "TechnicalEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                            },
+                            {
+                                "Description": "Conforme Anexo V PCAP"
+                            }
+                        ]
+                    },
+                    {
+                        "FinancialEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "5"
+                            },
+                            {
+                                "Description": "Conforme Anexo V PCAP"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "1"
+                            },
+                            {
+                                "Description": "Capacidad de obrar"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "2"
+                            },
+                            {
+                                "Description": "No prohibición para contratar"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "5"
+                            },
+                            {
+                                "Description": "Cumplimiento con las obligaciones tributarias"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "4"
+                            },
+                            {
+                                "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ContractExecutionRequirement": [
+                    {
+                        "Name": "Consideraciones de tipo social"
+                    },
+                    {
+                        "ExecutionRequirementCode": "2"
+                    },
+                    {
+                        "Description": "Si este pliego contempla la posibilidad de subcontratación de parte del objeto contractual, será condición especial de\r\nejecución la obligación de la empresa adjudicataria de acreditar el cumplimiento de los pagos a las empresas\r\nsubcontratistas o suministradoras."
+                    }
+                ]
+            },
+            {
+                "AwardingTerms": [
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "PRECIO"
+                            },
+                            {
+                                "Note": "Conforme Anexo X PCAP"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "1"
+                            },
+                            {
+                                "WeightNumeric": "80"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "REDUCCIÓN PLAZO DE ENTREGA"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "2"
+                            },
+                            {
+                                "WeightNumeric": "5"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "AMPLIACIÓN PLAZO DE GARANTIA"
+                            },
+                            {
+                                "Note": "Conforme Anexo X PCAP"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "2"
+                            },
+                            {
+                                "WeightNumeric": "15"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderRecipientParty": [
+                    {
+                        "EndpointID": "https://contrataciondelestado.es"
+                    }
+                ]
+            },
+            {
+                "Language": [
+                    {
+                        "ID": "es"
+                    }
+                ]
+            }
+        ]
+    ],
+    "RequiredFinancialGuarantee": [
+        [
+            {
+                "GuaranteeTypeCode": "2"
+            },
+            {
+                "AmountRate": "5"
+            }
+        ]
+    ],
+    "ContractFolderStatus": [
+        [
+            {
+                "ContractFolderID": "13/2025/1121/2025"
+            },
+            {
+                "ContractFolderStatusCode": "PUB"
+            },
+            {
+                "LocatedContractingParty": [
+                    {
+                        "ContractingPartyTypeCode": "3"
+                    },
+                    {
+                        "ActivityCode": "1"
+                    },
+                    {
+                        "BuyerProfileURIID": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=OSkZKO%2FNeOoQK2TEfXGy%2BA%3D%3D"
+                    },
+                    {
+                        "Party": [
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "L01220591"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "P2208100D"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "30999030143663"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Alcaldía del Ayuntamiento de Biescas"
+                                    }
+                                ]
+                            },
+                            {
+                                "PostalAddress": [
+                                    {
+                                        "CityName": "Biescas"
+                                    },
+                                    {
+                                        "PostalZone": "22630"
+                                    },
+                                    {
+                                        "AddressLine": [
+                                            {
+                                                "Line": "Plaza del Ayuntamiento, s/n"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "Contact": [
+                                    {
+                                        "Name": "Alcaldía del Ayuntamiento de Biescas"
+                                    },
+                                    {
+                                        "ElectronicMail": "noemimillan@biescas.es"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ParentLocatedParty": [
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Biescas"
+                                    }
+                                ]
+                            },
+                            {
+                                "ParentLocatedParty": [
+                                    {
+                                        "PartyName": [
+                                            {
+                                                "Name": "Ayuntamientos"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "ParentLocatedParty": [
+                                            {
+                                                "PartyName": [
+                                                    {
+                                                        "Name": "Huesca"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "ParentLocatedParty": [
+                                                    {
+                                                        "PartyName": [
+                                                            {
+                                                                "Name": "Aragón"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "ParentLocatedParty": [
+                                                            {
+                                                                "PartyName": [
+                                                                    {
+                                                                        "Name": "ENTIDADES LOCALES"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "ParentLocatedParty": [
+                                                                    {
+                                                                        "PartyName": [
+                                                                            {
+                                                                                "Name": "Sector Público"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ProcurementProject": [
+                    {
+                        "Name": "Suministro y montaje del vallado del campo de futbol de Biescas"
+                    },
+                    {
+                        "TypeCode": "1"
+                    },
+                    {
+                        "SubTypeCode": "2"
+                    },
+                    {
+                        "MixContractIndicator": "false"
+                    },
+                    {
+                        "BudgetAmount": [
+                            {
+                                "EstimatedOverallContractAmount": "19228.34"
+                            },
+                            {
+                                "TotalAmount": "23266.29"
+                            },
+                            {
+                                "TaxExclusiveAmount": "19228.34"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "34928200"
+                            }
+                        ]
+                    },
+                    {
+                        "RealizedLocation": [
+                            {
+                                "CountrySubentity": "Huesca"
+                            },
+                            {
+                                "CountrySubentityCode": "ES241"
+                            },
+                            {
+                                "Address": [
+                                    {
+                                        "CityName": "BIESCAS"
+                                    },
+                                    {
+                                        "PostalZone": "22630"
+                                    },
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "PlannedPeriod": [
+                            {
+                                "DurationMeasure": "2"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingTerms": [
+                    {
+                        "RequiredCurriculaIndicator": "false"
+                    },
+                    {
+                        "VariantConstraintIndicator": "false"
+                    },
+                    {
+                        "FundingProgramCode": "NO-EU"
+                    },
+                    {
+                        "ProcurementNationalLegislationCode": "3"
+                    },
+                    {
+                        "RequiredFinancialGuarantee": [
+                            {
+                                "GuaranteeTypeCode": "2"
+                            },
+                            {
+                                "AmountRate": "5"
+                            }
+                        ]
+                    },
+                    {
+                        "ProcurementLegislationDocumentReference": [
+                            {
+                                "ID": "N/A"
+                            }
+                        ]
+                    },
+                    {
+                        "TendererQualificationRequest": [
+                            {
+                                "TechnicalEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "OSR-TECH"
+                                    },
+                                    {
+                                        "Description": "Conforme Anexo V PCAP"
+                                    }
+                                ]
+                            },
+                            {
+                                "TechnicalEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                                    },
+                                    {
+                                        "Description": "Conforme Anexo V PCAP"
+                                    }
+                                ]
+                            },
+                            {
+                                "FinancialEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "5"
+                                    },
+                                    {
+                                        "Description": "Conforme Anexo V PCAP"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "1"
+                                    },
+                                    {
+                                        "Description": "Capacidad de obrar"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "2"
+                                    },
+                                    {
+                                        "Description": "No prohibición para contratar"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "5"
+                                    },
+                                    {
+                                        "Description": "Cumplimiento con las obligaciones tributarias"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "4"
+                                    },
+                                    {
+                                        "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ContractExecutionRequirement": [
+                            {
+                                "Name": "Consideraciones de tipo social"
+                            },
+                            {
+                                "ExecutionRequirementCode": "2"
+                            },
+                            {
+                                "Description": "Si este pliego contempla la posibilidad de subcontratación de parte del objeto contractual, será condición especial de\r\nejecución la obligación de la empresa adjudicataria de acreditar el cumplimiento de los pagos a las empresas\r\nsubcontratistas o suministradoras."
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingTerms": [
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "PRECIO"
+                                    },
+                                    {
+                                        "Note": "Conforme Anexo X PCAP"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "1"
+                                    },
+                                    {
+                                        "WeightNumeric": "80"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "REDUCCIÓN PLAZO DE ENTREGA"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "2"
+                                    },
+                                    {
+                                        "WeightNumeric": "5"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "AMPLIACIÓN PLAZO DE GARANTIA"
+                                    },
+                                    {
+                                        "Note": "Conforme Anexo X PCAP"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "2"
+                                    },
+                                    {
+                                        "WeightNumeric": "15"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "TenderRecipientParty": [
+                            {
+                                "EndpointID": "https://contrataciondelestado.es"
+                            }
+                        ]
+                    },
+                    {
+                        "Language": [
+                            {
+                                "ID": "es"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingProcess": [
+                    {
+                        "ProcedureCode": "9"
+                    },
+                    {
+                        "UrgencyCode": "1"
+                    },
+                    {
+                        "ContractingSystemCode": "0"
+                    },
+                    {
+                        "SubmissionMethodCode": "1"
+                    },
+                    {
+                        "OverThresholdIndicator": "false"
+                    },
+                    {
+                        "DocumentAvailabilityPeriod": [
+                            {
+                                "EndDate": "2025-10-27"
+                            },
+                            {
+                                "EndTime": "14:00:00"
+                            }
+                        ]
+                    },
+                    {
+                        "TenderSubmissionDeadlinePeriod": [
+                            {
+                                "EndDate": "2025-10-27"
+                            },
+                            {
+                                "EndTime": "23:59:00"
+                            },
+                            {
+                                "Description": "suministro y montaje del vallado campo fútbol de Biescas"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "LegalDocumentReference": [
+                    {
+                        "ID": "PCAP.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=teSFRIsPOb9bpEteHXtQf8YbaCulg9g6Y0NKy3pJ1f3zWHn4GiF9B%2BZWBKUiIJ%2BcQ5sydc/Rg1GsUSaXcgfeSG5JTpoCH518ylKsddb/fE7DdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "/O3rfqNFsigslqRMt5IBehrFGZw="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TechnicalDocumentReference": [
+                    {
+                        "ID": "Memoria tecnica vallado campo de futbol.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=2yeGaM4L9LfEY7o6WuhUBUqFKNZ02UC9EhTaS1IlDpAFQ4B7s2FND1/siTO5MZXQjAR%2BCFiMn%2Bhj01X%2BB4fbaHsblnyoNa7bczbNoZV5mo%2BCx2e6p7hqtlp2aFupgHMr&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "VlFhwCLk085BjR8mamUI0sFq2CA="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CD"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CN"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TendererQualificationRequest": [
+        [
+            {
+                "TechnicalEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "OSR-TECH"
+                    },
+                    {
+                        "Description": "Conforme Anexo V PCAP"
+                    }
+                ]
+            },
+            {
+                "TechnicalEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                    },
+                    {
+                        "Description": "Conforme Anexo V PCAP"
+                    }
+                ]
+            },
+            {
+                "FinancialEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "5"
+                    },
+                    {
+                        "Description": "Conforme Anexo V PCAP"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "1"
+                    },
+                    {
+                        "Description": "Capacidad de obrar"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "2"
+                    },
+                    {
+                        "Description": "No prohibición para contratar"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "5"
+                    },
+                    {
+                        "Description": "Cumplimiento con las obligaciones tributarias"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "4"
+                    },
+                    {
+                        "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                    }
+                ]
+            }
+        ]
+    ],
+    "ExternalReference": [
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=teSFRIsPOb9bpEteHXtQf8YbaCulg9g6Y0NKy3pJ1f3zWHn4GiF9B%2BZWBKUiIJ%2BcQ5sydc/Rg1GsUSaXcgfeSG5JTpoCH518ylKsddb/fE7DdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "/O3rfqNFsigslqRMt5IBehrFGZw="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=2yeGaM4L9LfEY7o6WuhUBUqFKNZ02UC9EhTaS1IlDpAFQ4B7s2FND1/siTO5MZXQjAR%2BCFiMn%2Bhj01X%2BB4fbaHsblnyoNa7bczbNoZV5mo%2BCx2e6p7hqtlp2aFupgHMr&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "VlFhwCLk085BjR8mamUI0sFq2CA="
+            }
+        ]
+    ],
+    "ProcurementProject": [
+        [
+            {
+                "Name": "Suministro y montaje del vallado del campo de futbol de Biescas"
+            },
+            {
+                "TypeCode": "1"
+            },
+            {
+                "SubTypeCode": "2"
+            },
+            {
+                "MixContractIndicator": "false"
+            },
+            {
+                "BudgetAmount": [
+                    {
+                        "EstimatedOverallContractAmount": "19228.34"
+                    },
+                    {
+                        "TotalAmount": "23266.29"
+                    },
+                    {
+                        "TaxExclusiveAmount": "19228.34"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "34928200"
+                    }
+                ]
+            },
+            {
+                "RealizedLocation": [
+                    {
+                        "CountrySubentity": "Huesca"
+                    },
+                    {
+                        "CountrySubentityCode": "ES241"
+                    },
+                    {
+                        "Address": [
+                            {
+                                "CityName": "BIESCAS"
+                            },
+                            {
+                                "PostalZone": "22630"
+                            },
+                            {
+                                "Country": [
+                                    {
+                                        "IdentificationCode": "ES"
+                                    },
+                                    {
+                                        "Name": "España"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "PlannedPeriod": [
+                    {
+                        "DurationMeasure": "2"
+                    }
+                ]
+            }
+        ]
+    ],
+    "Party": [
+        [
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "L01220591"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "P2208100D"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "30999030143663"
+                    }
+                ]
+            },
+            {
+                "PartyName": [
+                    {
+                        "Name": "Alcaldía del Ayuntamiento de Biescas"
+                    }
+                ]
+            },
+            {
+                "PostalAddress": [
+                    {
+                        "CityName": "Biescas"
+                    },
+                    {
+                        "PostalZone": "22630"
+                    },
+                    {
+                        "AddressLine": [
+                            {
+                                "Line": "Plaza del Ayuntamiento, s/n"
+                            }
+                        ]
+                    },
+                    {
+                        "Country": [
+                            {
+                                "IdentificationCode": "ES"
+                            },
+                            {
+                                "Name": "España"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Contact": [
+                    {
+                        "Name": "Alcaldía del Ayuntamiento de Biescas"
+                    },
+                    {
+                        "ElectronicMail": "noemimillan@biescas.es"
+                    }
+                ]
+            }
+        ]
+    ],
+    "ProcurementProjectLot": [],
+    "ExternalData": [],
+    "AdditionalDocumentReference": [],
+    "LegalDocumentReference": [
+        [
+            {
+                "ID": "PCAP.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=teSFRIsPOb9bpEteHXtQf8YbaCulg9g6Y0NKy3pJ1f3zWHn4GiF9B%2BZWBKUiIJ%2BcQ5sydc/Rg1GsUSaXcgfeSG5JTpoCH518ylKsddb/fE7DdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "/O3rfqNFsigslqRMt5IBehrFGZw="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TechnicalDocumentReference": [
+        [
+            {
+                "ID": "Memoria tecnica vallado campo de futbol.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=2yeGaM4L9LfEY7o6WuhUBUqFKNZ02UC9EhTaS1IlDpAFQ4B7s2FND1/siTO5MZXQjAR%2BCFiMn%2Bhj01X%2BB4fbaHsblnyoNa7bczbNoZV5mo%2BCx2e6p7hqtlp2aFupgHMr&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "VlFhwCLk085BjR8mamUI0sFq2CA="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderSubmissionDeadlinePeriod": [
+        [
+            {
+                "EndDate": "2025-10-27"
+            },
+            {
+                "EndTime": "23:59:00"
+            },
+            {
+                "Description": "suministro y montaje del vallado campo fútbol de Biescas"
+            }
+        ]
+    ]
+}

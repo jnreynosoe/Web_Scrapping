@@ -1,0 +1,1523 @@
+{
+    "summary": [
+        "Id licitación: SUM 71/2025; Órgano de Contratación: Alcaldía del Ajuntament de Calp; Importe: 12613.95 EUR; Estado: PUB"
+    ],
+    "updated": [
+        "2025-10-12T12:18:49.107+02:00"
+    ],
+    "AwardingTerms": [
+        [
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "1. Oferta económica"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "1"
+                    },
+                    {
+                        "WeightNumeric": "95"
+                    }
+                ]
+            },
+            {
+                "AwardingCriteria": [
+                    {
+                        "AwardingCriteriaTypeCode": "OBJ"
+                    },
+                    {
+                        "Description": "2. Voluntariado corporativo"
+                    },
+                    {
+                        "AwardingCriteriaSubTypeCode": "2"
+                    },
+                    {
+                        "WeightNumeric": "5"
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderingTerms": [
+        [
+            {
+                "RequiredCurriculaIndicator": "false"
+            },
+            {
+                "VariantConstraintIndicator": "false"
+            },
+            {
+                "FundingProgramCode": "NO-EU"
+            },
+            {
+                "ProcurementNationalLegislationCode": "3"
+            },
+            {
+                "RequiredFinancialGuarantee": [
+                    {
+                        "GuaranteeTypeCode": "2"
+                    },
+                    {
+                        "AmountRate": "5"
+                    }
+                ]
+            },
+            {
+                "ProcurementLegislationDocumentReference": [
+                    {
+                        "ID": "2014/24/EU"
+                    }
+                ]
+            },
+            {
+                "TendererQualificationRequest": [
+                    {
+                        "TechnicalEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                            },
+                            {
+                                "Description": "Según PCAP"
+                            }
+                        ]
+                    },
+                    {
+                        "FinancialEvaluationCriteria": [
+                            {
+                                "EvaluationCriteriaTypeCode": "5"
+                            },
+                            {
+                                "Description": "Según PCAP"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "2"
+                            },
+                            {
+                                "Description": "No prohibición para contratar"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "1"
+                            },
+                            {
+                                "Description": "Capacidad de obrar"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "5"
+                            },
+                            {
+                                "Description": "Cumplimiento con las obligaciones tributarias"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "4"
+                            },
+                            {
+                                "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                            }
+                        ]
+                    },
+                    {
+                        "SpecificTendererRequirement": [
+                            {
+                                "RequirementTypeCode": "9"
+                            },
+                            {
+                                "Description": "Para las empresas extranjeras, declaración de sometimiento a la legislación española."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ContractExecutionRequirement": [
+                    {
+                        "Name": "Consideraciones de tipo medioambiental"
+                    },
+                    {
+                        "ExecutionRequirementCode": "1"
+                    },
+                    {
+                        "Description": "Según PCAP: La empresa adjudicataria está obligada a que todos los productos que sean suministrados estén embalados con productos reciclables y a que los productos utilizados en la ejecución del contrato sean respetuosos con el medio ambiente."
+                    }
+                ]
+            },
+            {
+                "AwardingTerms": [
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "1. Oferta económica"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "1"
+                            },
+                            {
+                                "WeightNumeric": "95"
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingCriteria": [
+                            {
+                                "AwardingCriteriaTypeCode": "OBJ"
+                            },
+                            {
+                                "Description": "2. Voluntariado corporativo"
+                            },
+                            {
+                                "AwardingCriteriaSubTypeCode": "2"
+                            },
+                            {
+                                "WeightNumeric": "5"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderRecipientParty": [
+                    {
+                        "EndpointID": "https://contrataciondelestado.es"
+                    }
+                ]
+            },
+            {
+                "Language": [
+                    {
+                        "ID": "es"
+                    }
+                ]
+            }
+        ]
+    ],
+    "RequiredFinancialGuarantee": [
+        [
+            {
+                "GuaranteeTypeCode": "2"
+            },
+            {
+                "AmountRate": "5"
+            }
+        ]
+    ],
+    "ContractFolderStatus": [
+        [
+            {
+                "ContractFolderID": "SUM 71/2025"
+            },
+            {
+                "ContractFolderStatusCode": "PUB"
+            },
+            {
+                "LocatedContractingParty": [
+                    {
+                        "ContractingPartyTypeCode": "3"
+                    },
+                    {
+                        "ActivityCode": "1"
+                    },
+                    {
+                        "BuyerProfileURIID": "https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=l8bPegW7eOU%3D"
+                    },
+                    {
+                        "Party": [
+                            {
+                                "WebsiteURI": "http://www.calp.es"
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "L01030475"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "P0304700H"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyIdentification": [
+                                    {
+                                        "ID": "30225810037181"
+                                    }
+                                ]
+                            },
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Alcaldía del Ajuntament de Calp"
+                                    }
+                                ]
+                            },
+                            {
+                                "PostalAddress": [
+                                    {
+                                        "CityName": "Calp (Alicante)"
+                                    },
+                                    {
+                                        "PostalZone": "03710"
+                                    },
+                                    {
+                                        "AddressLine": [
+                                            {
+                                                "Line": "Avda. Ifach, 12"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "Contact": [
+                                    {
+                                        "Name": "Alcaldía del Ajuntament de Calp"
+                                    },
+                                    {
+                                        "Telephone": "965833600"
+                                    },
+                                    {
+                                        "Telefax": "965833304"
+                                    },
+                                    {
+                                        "ElectronicMail": "contratacion@ajcalp.es"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ParentLocatedParty": [
+                            {
+                                "PartyName": [
+                                    {
+                                        "Name": "Calp"
+                                    }
+                                ]
+                            },
+                            {
+                                "ParentLocatedParty": [
+                                    {
+                                        "PartyName": [
+                                            {
+                                                "Name": "Ayuntamientos"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "ParentLocatedParty": [
+                                            {
+                                                "PartyName": [
+                                                    {
+                                                        "Name": "Alicante"
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "ParentLocatedParty": [
+                                                    {
+                                                        "PartyName": [
+                                                            {
+                                                                "Name": "Comunidad Valenciana"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "ParentLocatedParty": [
+                                                            {
+                                                                "PartyName": [
+                                                                    {
+                                                                        "Name": "ENTIDADES LOCALES"
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "ParentLocatedParty": [
+                                                                    {
+                                                                        "PartyName": [
+                                                                            {
+                                                                                "Name": "Sector Público"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ProcurementProject": [
+                    {
+                        "Name": "Suministro de proyectores LED para las instalaciones deportivas municipales de Calp (Alicante)"
+                    },
+                    {
+                        "TypeCode": "1"
+                    },
+                    {
+                        "SubTypeCode": "2"
+                    },
+                    {
+                        "MixContractIndicator": "false"
+                    },
+                    {
+                        "BudgetAmount": [
+                            {
+                                "EstimatedOverallContractAmount": "12613.95"
+                            },
+                            {
+                                "TotalAmount": "15262.88"
+                            },
+                            {
+                                "TaxExclusiveAmount": "12613.95"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "31520000"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "31527000"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "31527200"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "50232000"
+                            }
+                        ]
+                    },
+                    {
+                        "RequiredCommodityClassification": [
+                            {
+                                "ItemClassificationCode": "31500000"
+                            }
+                        ]
+                    },
+                    {
+                        "RealizedLocation": [
+                            {
+                                "CountrySubentity": "Alicante/Alacant"
+                            },
+                            {
+                                "CountrySubentityCode": "ES521"
+                            },
+                            {
+                                "Address": [
+                                    {
+                                        "Country": [
+                                            {
+                                                "IdentificationCode": "ES"
+                                            },
+                                            {
+                                                "Name": "España"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "PlannedPeriod": [
+                            {
+                                "DurationMeasure": "20"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingTerms": [
+                    {
+                        "RequiredCurriculaIndicator": "false"
+                    },
+                    {
+                        "VariantConstraintIndicator": "false"
+                    },
+                    {
+                        "FundingProgramCode": "NO-EU"
+                    },
+                    {
+                        "ProcurementNationalLegislationCode": "3"
+                    },
+                    {
+                        "RequiredFinancialGuarantee": [
+                            {
+                                "GuaranteeTypeCode": "2"
+                            },
+                            {
+                                "AmountRate": "5"
+                            }
+                        ]
+                    },
+                    {
+                        "ProcurementLegislationDocumentReference": [
+                            {
+                                "ID": "2014/24/EU"
+                            }
+                        ]
+                    },
+                    {
+                        "TendererQualificationRequest": [
+                            {
+                                "TechnicalEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                                    },
+                                    {
+                                        "Description": "Según PCAP"
+                                    }
+                                ]
+                            },
+                            {
+                                "FinancialEvaluationCriteria": [
+                                    {
+                                        "EvaluationCriteriaTypeCode": "5"
+                                    },
+                                    {
+                                        "Description": "Según PCAP"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "2"
+                                    },
+                                    {
+                                        "Description": "No prohibición para contratar"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "1"
+                                    },
+                                    {
+                                        "Description": "Capacidad de obrar"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "5"
+                                    },
+                                    {
+                                        "Description": "Cumplimiento con las obligaciones tributarias"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "4"
+                                    },
+                                    {
+                                        "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                                    }
+                                ]
+                            },
+                            {
+                                "SpecificTendererRequirement": [
+                                    {
+                                        "RequirementTypeCode": "9"
+                                    },
+                                    {
+                                        "Description": "Para las empresas extranjeras, declaración de sometimiento a la legislación española."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ContractExecutionRequirement": [
+                            {
+                                "Name": "Consideraciones de tipo medioambiental"
+                            },
+                            {
+                                "ExecutionRequirementCode": "1"
+                            },
+                            {
+                                "Description": "Según PCAP: La empresa adjudicataria está obligada a que todos los productos que sean suministrados estén embalados con productos reciclables y a que los productos utilizados en la ejecución del contrato sean respetuosos con el medio ambiente."
+                            }
+                        ]
+                    },
+                    {
+                        "AwardingTerms": [
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "1. Oferta económica"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "1"
+                                    },
+                                    {
+                                        "WeightNumeric": "95"
+                                    }
+                                ]
+                            },
+                            {
+                                "AwardingCriteria": [
+                                    {
+                                        "AwardingCriteriaTypeCode": "OBJ"
+                                    },
+                                    {
+                                        "Description": "2. Voluntariado corporativo"
+                                    },
+                                    {
+                                        "AwardingCriteriaSubTypeCode": "2"
+                                    },
+                                    {
+                                        "WeightNumeric": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "TenderRecipientParty": [
+                            {
+                                "EndpointID": "https://contrataciondelestado.es"
+                            }
+                        ]
+                    },
+                    {
+                        "Language": [
+                            {
+                                "ID": "es"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TenderingProcess": [
+                    {
+                        "ProcedureCode": "1"
+                    },
+                    {
+                        "UrgencyCode": "1"
+                    },
+                    {
+                        "ContractingSystemCode": "0"
+                    },
+                    {
+                        "SubmissionMethodCode": "1"
+                    },
+                    {
+                        "OverThresholdIndicator": "false"
+                    },
+                    {
+                        "TenderSubmissionDeadlinePeriod": [
+                            {
+                                "EndDate": "2025-10-28"
+                            },
+                            {
+                                "EndTime": "10:00:00"
+                            },
+                            {
+                                "Description": "La preparación y presentación de ofertas se realizará haciendo uso exclusivamente de la Herramienta que a tal efecto pone a disposición la Plataforma de Contratación del Sector Público a los licitadores. Recuerde no demorar el proceso de preparación y tenga en cuenta que el horario de soporte de la Plataforma es L-J de 9 a 19 y V de 9 a 15 en la dirección licitacionE@hacienda.gob.es"
+                            }
+                        ]
+                    },
+                    {
+                        "AuctionTerms": [
+                            {
+                                "AuctionConstraintIndicator": "false"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "LegalDocumentReference": [
+                    {
+                        "ID": "PCAP.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=J80gwt7hceZdbIcQXI6%2B6B62gySD/k1Ragca%2BNVKn%2BVWaagyQb4b7d%2B4IMpBRKRAW1DgF1oqmpTHko8oAWAc9gQcA2VTlwui72zHAhchPCR45ClyWkoJ44mKM70IFcOu&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "fRJSut5cTkda7YTuMv1F6iHM5uA="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "TechnicalDocumentReference": [
+                    {
+                        "ID": "PPT.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=X953mVjHwCwU4jA%2BMPu1T635D3YEJoOttriTpadBJyeyknHGjSJSC85J0ecDoVh9BKNJOXyFbOpd6blhckJSb4dLBZ0Ebthtnm7gAeFTKuIZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "SuPRvmtSLyPH6QqrYknuDPDjXT4="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "AdditionalDocumentReference": [
+                    {
+                        "ID": "DECL NUM TRABAJ.odt"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=7NhCoT%2B2e32pPDKIrcT7iX8WdzzN4pUCLTwve8pEsKaXdZYJzQc%2BlZmbP57MDJDT%2Bu/MAnQVStVX7aH/WCcrIrl1Sdu/3Wq1J0mjhV83VNdJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "DRyJvSW4m5++jZgYeccY7YAO7bA="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "AdditionalDocumentReference": [
+                    {
+                        "ID": "DEUC SUM 71-2025.pdf"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=mJMvWqensX9ViMMlprlXkdlYUKspx%2BFB/60Qi9t7R51huCZl/0osTj0xK/prBdurL63ipBvyAPLNWiUjflaZTgYdGe3FlxNrklG8048%2B5YuB0nvVKRzfe4rpHcnlPhSZ&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "fF2ds4Nug+rtA6/eZYY4f4aFcvE="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "AdditionalDocumentReference": [
+                    {
+                        "ID": "DEUC SUM 71-2025.xml"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=iKQt7tW5cUtfXm2ztUppsOCWkO0EDWrs4qcPr4LW/6wB80Y2XSRA%2BvRyYabp7CqZi88L2IQlAdjexnKMHdMUKg/jwLPXgjR4uisKY3kwHCvDdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "QiwH1+Jjlregl71II8ZBe6oFgPg="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "AdditionalDocumentReference": [
+                    {
+                        "ID": "DOCS EDITABLES.odt"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=lm%2BxXaDWh6lZ3Fmtwt%2B0jMAyaAsrUc7z8eQAgG%2B0xZnBRUqZVVvU6%2BedY86mrVyXoBdwm6MoHc7qwNQOxmSrZzvW8wrkvoAvb1Z0oVCuNMXfdyQgZAdTm3EfcUAC7CJ6&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "OXf4uptW+lngVYSedlV431DbuF4="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "AdditionalDocumentReference": [
+                    {
+                        "ID": "MOD PROP EC.odt"
+                    },
+                    {
+                        "Attachment": [
+                            {
+                                "ExternalReference": [
+                                    {
+                                        "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=B94APELIZ21OBSw/EATKNU5LgCU7RrCP7wK/l8bA%2BlXQWU88oTj9OHh8PR9q6unXrxTo0ahU4XODrCGn5kXVmeoDUr4N1QiM%2BT6dxrV2YlR7QB3HKyQaFUExmUVQCerk&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                                    },
+                                    {
+                                        "DocumentHash": "NGjgnxalV31SejzN6Yh4ggcMZ1I="
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CD"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "ValidNoticeInfo": [
+                    {
+                        "NoticeTypeCode": "DOC_CN"
+                    },
+                    {
+                        "AdditionalPublicationStatus": [
+                            {
+                                "PublicationMediaName": "Perfil del contratante"
+                            },
+                            {
+                                "AdditionalPublicationDocumentReference": [
+                                    {
+                                        "IssueDate": "2025-10-12"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "GeneralDocument": [
+                    {
+                        "GeneralDocumentDocumentReference": [
+                            {
+                                "ID": "2025-d46097de-1366-4ef1-b7ea-1529c63f2428"
+                            },
+                            {
+                                "DocumentTypeCode": "ZZZ"
+                            },
+                            {
+                                "Attachment": [
+                                    {
+                                        "ExternalReference": [
+                                            {
+                                                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-d46097de-1366-4ef1-b7ea-1529c63f2428"
+                                            },
+                                            {
+                                                "FileName": "02. Retención de crédito"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "GeneralDocument": [
+                    {
+                        "GeneralDocumentDocumentReference": [
+                            {
+                                "ID": "2025-14c03fc2-4ce2-48c9-9057-733c1561a0b2"
+                            },
+                            {
+                                "DocumentTypeCode": "ZZZ"
+                            },
+                            {
+                                "Attachment": [
+                                    {
+                                        "ExternalReference": [
+                                            {
+                                                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-14c03fc2-4ce2-48c9-9057-733c1561a0b2"
+                                            },
+                                            {
+                                                "FileName": "01. Providencia de inicio"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "GeneralDocument": [
+                    {
+                        "GeneralDocumentDocumentReference": [
+                            {
+                                "ID": "2025-4fedfe8b-b29b-4482-998c-67b7eef31071"
+                            },
+                            {
+                                "DocumentTypeCode": "ZZZ"
+                            },
+                            {
+                                "Attachment": [
+                                    {
+                                        "ExternalReference": [
+                                            {
+                                                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-4fedfe8b-b29b-4482-998c-67b7eef31071"
+                                            },
+                                            {
+                                                "FileName": "03. Informe de secretaría"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "GeneralDocument": [
+                    {
+                        "GeneralDocumentDocumentReference": [
+                            {
+                                "ID": "2025-ca49e49c-3d88-460f-96a7-e673984bff88"
+                            },
+                            {
+                                "DocumentTypeCode": "ZZZ"
+                            },
+                            {
+                                "Attachment": [
+                                    {
+                                        "ExternalReference": [
+                                            {
+                                                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-ca49e49c-3d88-460f-96a7-e673984bff88"
+                                            },
+                                            {
+                                                "FileName": "05. Decreto aprobación expediente y convocatoria"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "GeneralDocument": [
+                    {
+                        "GeneralDocumentDocumentReference": [
+                            {
+                                "ID": "2025-749b81e1-3f3e-4130-95c9-15cbf18b1d57"
+                            },
+                            {
+                                "DocumentTypeCode": "ZZZ"
+                            },
+                            {
+                                "Attachment": [
+                                    {
+                                        "ExternalReference": [
+                                            {
+                                                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-749b81e1-3f3e-4130-95c9-15cbf18b1d57"
+                                            },
+                                            {
+                                                "FileName": "04. Fiscalización"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TendererQualificationRequest": [
+        [
+            {
+                "TechnicalEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "OSR-COMPTASK"
+                    },
+                    {
+                        "Description": "Según PCAP"
+                    }
+                ]
+            },
+            {
+                "FinancialEvaluationCriteria": [
+                    {
+                        "EvaluationCriteriaTypeCode": "5"
+                    },
+                    {
+                        "Description": "Según PCAP"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "2"
+                    },
+                    {
+                        "Description": "No prohibición para contratar"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "1"
+                    },
+                    {
+                        "Description": "Capacidad de obrar"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "5"
+                    },
+                    {
+                        "Description": "Cumplimiento con las obligaciones tributarias"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "4"
+                    },
+                    {
+                        "Description": "Cumplimiento con las obligaciones con la Seguridad Social"
+                    }
+                ]
+            },
+            {
+                "SpecificTendererRequirement": [
+                    {
+                        "RequirementTypeCode": "9"
+                    },
+                    {
+                        "Description": "Para las empresas extranjeras, declaración de sometimiento a la legislación española."
+                    }
+                ]
+            }
+        ]
+    ],
+    "ExternalReference": [
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=J80gwt7hceZdbIcQXI6%2B6B62gySD/k1Ragca%2BNVKn%2BVWaagyQb4b7d%2B4IMpBRKRAW1DgF1oqmpTHko8oAWAc9gQcA2VTlwui72zHAhchPCR45ClyWkoJ44mKM70IFcOu&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "fRJSut5cTkda7YTuMv1F6iHM5uA="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=X953mVjHwCwU4jA%2BMPu1T635D3YEJoOttriTpadBJyeyknHGjSJSC85J0ecDoVh9BKNJOXyFbOpd6blhckJSb4dLBZ0Ebthtnm7gAeFTKuIZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "SuPRvmtSLyPH6QqrYknuDPDjXT4="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=7NhCoT%2B2e32pPDKIrcT7iX8WdzzN4pUCLTwve8pEsKaXdZYJzQc%2BlZmbP57MDJDT%2Bu/MAnQVStVX7aH/WCcrIrl1Sdu/3Wq1J0mjhV83VNdJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "DRyJvSW4m5++jZgYeccY7YAO7bA="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=mJMvWqensX9ViMMlprlXkdlYUKspx%2BFB/60Qi9t7R51huCZl/0osTj0xK/prBdurL63ipBvyAPLNWiUjflaZTgYdGe3FlxNrklG8048%2B5YuB0nvVKRzfe4rpHcnlPhSZ&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "fF2ds4Nug+rtA6/eZYY4f4aFcvE="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=iKQt7tW5cUtfXm2ztUppsOCWkO0EDWrs4qcPr4LW/6wB80Y2XSRA%2BvRyYabp7CqZi88L2IQlAdjexnKMHdMUKg/jwLPXgjR4uisKY3kwHCvDdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "QiwH1+Jjlregl71II8ZBe6oFgPg="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=lm%2BxXaDWh6lZ3Fmtwt%2B0jMAyaAsrUc7z8eQAgG%2B0xZnBRUqZVVvU6%2BedY86mrVyXoBdwm6MoHc7qwNQOxmSrZzvW8wrkvoAvb1Z0oVCuNMXfdyQgZAdTm3EfcUAC7CJ6&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "OXf4uptW+lngVYSedlV431DbuF4="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=B94APELIZ21OBSw/EATKNU5LgCU7RrCP7wK/l8bA%2BlXQWU88oTj9OHh8PR9q6unXrxTo0ahU4XODrCGn5kXVmeoDUr4N1QiM%2BT6dxrV2YlR7QB3HKyQaFUExmUVQCerk&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+            },
+            {
+                "DocumentHash": "NGjgnxalV31SejzN6Yh4ggcMZ1I="
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-d46097de-1366-4ef1-b7ea-1529c63f2428"
+            },
+            {
+                "FileName": "02. Retención de crédito"
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-14c03fc2-4ce2-48c9-9057-733c1561a0b2"
+            },
+            {
+                "FileName": "01. Providencia de inicio"
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-4fedfe8b-b29b-4482-998c-67b7eef31071"
+            },
+            {
+                "FileName": "03. Informe de secretaría"
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-ca49e49c-3d88-460f-96a7-e673984bff88"
+            },
+            {
+                "FileName": "05. Decreto aprobación expediente y convocatoria"
+            }
+        ],
+        [
+            {
+                "URI": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-749b81e1-3f3e-4130-95c9-15cbf18b1d57"
+            },
+            {
+                "FileName": "04. Fiscalización"
+            }
+        ]
+    ],
+    "ProcurementProject": [
+        [
+            {
+                "Name": "Suministro de proyectores LED para las instalaciones deportivas municipales de Calp (Alicante)"
+            },
+            {
+                "TypeCode": "1"
+            },
+            {
+                "SubTypeCode": "2"
+            },
+            {
+                "MixContractIndicator": "false"
+            },
+            {
+                "BudgetAmount": [
+                    {
+                        "EstimatedOverallContractAmount": "12613.95"
+                    },
+                    {
+                        "TotalAmount": "15262.88"
+                    },
+                    {
+                        "TaxExclusiveAmount": "12613.95"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "31520000"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "31527000"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "31527200"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "50232000"
+                    }
+                ]
+            },
+            {
+                "RequiredCommodityClassification": [
+                    {
+                        "ItemClassificationCode": "31500000"
+                    }
+                ]
+            },
+            {
+                "RealizedLocation": [
+                    {
+                        "CountrySubentity": "Alicante/Alacant"
+                    },
+                    {
+                        "CountrySubentityCode": "ES521"
+                    },
+                    {
+                        "Address": [
+                            {
+                                "Country": [
+                                    {
+                                        "IdentificationCode": "ES"
+                                    },
+                                    {
+                                        "Name": "España"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "PlannedPeriod": [
+                    {
+                        "DurationMeasure": "20"
+                    }
+                ]
+            }
+        ]
+    ],
+    "Party": [
+        [
+            {
+                "WebsiteURI": "http://www.calp.es"
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "L01030475"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "P0304700H"
+                    }
+                ]
+            },
+            {
+                "PartyIdentification": [
+                    {
+                        "ID": "30225810037181"
+                    }
+                ]
+            },
+            {
+                "PartyName": [
+                    {
+                        "Name": "Alcaldía del Ajuntament de Calp"
+                    }
+                ]
+            },
+            {
+                "PostalAddress": [
+                    {
+                        "CityName": "Calp (Alicante)"
+                    },
+                    {
+                        "PostalZone": "03710"
+                    },
+                    {
+                        "AddressLine": [
+                            {
+                                "Line": "Avda. Ifach, 12"
+                            }
+                        ]
+                    },
+                    {
+                        "Country": [
+                            {
+                                "IdentificationCode": "ES"
+                            },
+                            {
+                                "Name": "España"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Contact": [
+                    {
+                        "Name": "Alcaldía del Ajuntament de Calp"
+                    },
+                    {
+                        "Telephone": "965833600"
+                    },
+                    {
+                        "Telefax": "965833304"
+                    },
+                    {
+                        "ElectronicMail": "contratacion@ajcalp.es"
+                    }
+                ]
+            }
+        ]
+    ],
+    "ProcurementProjectLot": [],
+    "ExternalData": [],
+    "AdditionalDocumentReference": [
+        [
+            {
+                "ID": "DECL NUM TRABAJ.odt"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=7NhCoT%2B2e32pPDKIrcT7iX8WdzzN4pUCLTwve8pEsKaXdZYJzQc%2BlZmbP57MDJDT%2Bu/MAnQVStVX7aH/WCcrIrl1Sdu/3Wq1J0mjhV83VNdJOVDbGCDM%2BMigrvuVS7Rv&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "DRyJvSW4m5++jZgYeccY7YAO7bA="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "ID": "DEUC SUM 71-2025.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=mJMvWqensX9ViMMlprlXkdlYUKspx%2BFB/60Qi9t7R51huCZl/0osTj0xK/prBdurL63ipBvyAPLNWiUjflaZTgYdGe3FlxNrklG8048%2B5YuB0nvVKRzfe4rpHcnlPhSZ&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "fF2ds4Nug+rtA6/eZYY4f4aFcvE="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "ID": "DEUC SUM 71-2025.xml"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=iKQt7tW5cUtfXm2ztUppsOCWkO0EDWrs4qcPr4LW/6wB80Y2XSRA%2BvRyYabp7CqZi88L2IQlAdjexnKMHdMUKg/jwLPXgjR4uisKY3kwHCvDdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "QiwH1+Jjlregl71II8ZBe6oFgPg="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "ID": "DOCS EDITABLES.odt"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=lm%2BxXaDWh6lZ3Fmtwt%2B0jMAyaAsrUc7z8eQAgG%2B0xZnBRUqZVVvU6%2BedY86mrVyXoBdwm6MoHc7qwNQOxmSrZzvW8wrkvoAvb1Z0oVCuNMXfdyQgZAdTm3EfcUAC7CJ6&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "OXf4uptW+lngVYSedlV431DbuF4="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "ID": "MOD PROP EC.odt"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=B94APELIZ21OBSw/EATKNU5LgCU7RrCP7wK/l8bA%2BlXQWU88oTj9OHh8PR9q6unXrxTo0ahU4XODrCGn5kXVmeoDUr4N1QiM%2BT6dxrV2YlR7QB3HKyQaFUExmUVQCerk&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "NGjgnxalV31SejzN6Yh4ggcMZ1I="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "LegalDocumentReference": [
+        [
+            {
+                "ID": "PCAP.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=J80gwt7hceZdbIcQXI6%2B6B62gySD/k1Ragca%2BNVKn%2BVWaagyQb4b7d%2B4IMpBRKRAW1DgF1oqmpTHko8oAWAc9gQcA2VTlwui72zHAhchPCR45ClyWkoJ44mKM70IFcOu&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "fRJSut5cTkda7YTuMv1F6iHM5uA="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TechnicalDocumentReference": [
+        [
+            {
+                "ID": "PPT.pdf"
+            },
+            {
+                "Attachment": [
+                    {
+                        "ExternalReference": [
+                            {
+                                "URI": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=X953mVjHwCwU4jA%2BMPu1T635D3YEJoOttriTpadBJyeyknHGjSJSC85J0ecDoVh9BKNJOXyFbOpd6blhckJSb4dLBZ0Ebthtnm7gAeFTKuIZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+                            },
+                            {
+                                "DocumentHash": "SuPRvmtSLyPH6QqrYknuDPDjXT4="
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    ],
+    "TenderSubmissionDeadlinePeriod": [
+        [
+            {
+                "EndDate": "2025-10-28"
+            },
+            {
+                "EndTime": "10:00:00"
+            },
+            {
+                "Description": "La preparación y presentación de ofertas se realizará haciendo uso exclusivamente de la Herramienta que a tal efecto pone a disposición la Plataforma de Contratación del Sector Público a los licitadores. Recuerde no demorar el proceso de preparación y tenga en cuenta que el horario de soporte de la Plataforma es L-J de 9 a 19 y V de 9 a 15 en la dirección licitacionE@hacienda.gob.es"
+            }
+        ]
+    ]
+}
