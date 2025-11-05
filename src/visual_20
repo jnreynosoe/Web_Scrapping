@@ -1,0 +1,222 @@
+import flet as ft
+import pandas as pd
+from tabulate import tabulate
+
+# ---------------- LECTURA DE LOS DATAFRAMES ----------------
+# Puedes sustituir esto por tus lecturas reales de parquet o csv
+datos_general = pd.read_parquet("Pliegos_general.parquet", engine="pyarrow")
+requisitos = pd.read_parquet("Requisitos_general.parquet", engine="pyarrow")
+criterios = pd.read_parquet("Criterios_general.parquet", engine="pyarrow")
+documentacion = pd.read_parquet("Documentacion_general.parquet", engine="pyarrow")
+
+print(tabulate(documentacion,tablefmt='fancy_grid'))
+
+# ---------------- PÁGINA INICIAL DE FILTROS -----------
+def init_page(page,pliego_id):
+    pass
+
+# ---------------- PÁGINA DE DETALLES ----------------
+def details_page(page, pliego_id):
+    # Buscar el proyecto por su ID
+    item = datos_general[datos_general["ID"] == pliego_id]
+    if item.empty:
+        return ft.Text("No se encontró el registro")
+
+    item = item.iloc[0].to_dict()
+
+    # Documentos asociados
+    docs = documentacion[documentacion["pliego_id"] == pliego_id].to_dict(orient="records")
+
+    # -------- FORMULARIO EN GRILLA --------
+    grid = ft.ResponsiveRow(
+        controls=[
+            ft.TextField(label="ID", value=str(item["ID"]), col={"sm": 2}),
+            ft.TextField(label="NOMBRE_PROYECTO", value=item.get("NOMBRE_PROYECTO", ""), col={"sm": 5}),
+            ft.TextField(label="carpeta_origen", value=item.get("carpeta_origen", ""), col={"sm": 3}),
+            ft.TextField(label="FECHA_ACTUALIZACION", value=str(item.get("FECHA_ACTUALIZACION", "")), col={"sm": 3}),
+            ft.TextField(label="FECHA_LIMITE", value=str(item.get("FECHA_LIMITE", "")), col={"sm": 3}),
+        ]
+    )
+
+    # -------- TABLA DE DOCUMENTACIÓN --------
+    tabla_docs = ft.DataTable(
+        columns=[
+            ft.DataColumn(ft.Text("pliego_id")),
+            ft.DataColumn(ft.Text("tipo")),
+            ft.DataColumn(ft.Text("descripcion")),
+            ft.DataColumn(ft.Text("URI")),
+        ],
+        rows=[
+            ft.DataRow(
+                cells=[
+                    ft.DataCell(ft.Text(str(d["pliego_id"]))),
+                    ft.DataCell(ft.Text(str(d["tipo"]))),
+                    ft.DataCell(ft.Text(str(d["descripcion"]))),
+                    ft.DataCell(ft.Text(str(d["code_type"]))),
+                ]
+            )
+            for d in docs
+        ],
+    )
+
+    tabla_docs_contenedor = ft.Container(
+        content=ft.Column([tabla_docs], scroll=ft.ScrollMode.ALWAYS, expand=True),
+        height=page.height * 0.3,
+        border=ft.border.all(1, ft.Colors.GREY_400),
+        padding=10,
+    )
+
+    return ft.View(
+        "/details",
+        controls=[
+            ft.Text("Detalles del Proyecto", size=20, weight=ft.FontWeight.BOLD),
+            grid,
+            ft.Divider(),
+            ft.Text("Documentación relacionada", size=16),
+            tabla_docs_contenedor,
+            ft.ElevatedButton("Volver", on_click=lambda e: page.go("/")),
+        ],
+        scroll=ft.ScrollMode.ALWAYS,
+    )
+
+
+# ---------------- PÁGINA PRINCIPAL ----------------
+def home_page(page):
+    selected_id = None
+
+    def on_row_click(e):
+        nonlocal selected_id
+        selected_id = e.control.data["ID"]
+
+    def go_to_details(e):
+        if selected_id:
+            page.session.set("selected_id", selected_id)
+            page.go("/details")
+
+    # -------- TABLA GENERAL --------
+    tabla_general = ft.DataTable(
+        columns=[
+            ft.DataColumn(ft.Text("ID")),
+            ft.DataColumn(ft.Text("NOMBRE_PROYECTO")),
+            ft.DataColumn(ft.Text("FECHA_LIMITE")),
+        ],
+        rows=[
+            ft.DataRow(
+                cells=[
+                    ft.DataCell(ft.Text(str(row["ID"]))),
+                    ft.DataCell(ft.Text(str(row["NOMBRE_PROYECTO"]))),
+                    ft.DataCell(ft.Text(str(row["FECHA_LIMITE"]))),
+                ],
+                data=row,
+                on_select_changed=on_row_click,
+            )
+            for _, row in datos_general.iterrows()
+        ],
+    )
+
+    # -------- TABLAS RELACIONADAS --------
+    tabla_requisitos = ft.DataTable(
+        columns=[
+            ft.DataColumn(ft.Text("pliego_id")),
+            ft.DataColumn(ft.Text("TIPO")),
+            ft.DataColumn(ft.Text("DESCRIPCION")),
+        ],
+        rows=[
+            ft.DataRow(
+                cells=[
+                    ft.DataCell(ft.Text(str(row["pliego_id"]))),
+                    ft.DataCell(ft.Text(str(row["TIPO"]))),
+                    ft.DataCell(ft.Text(str(row["DESCRIPCION"]))),
+                ]
+            )
+            for _, row in requisitos.head(50).iterrows()  # mostramos sólo algunos
+        ],
+    )
+
+    tabla_criterios = ft.DataTable(
+        columns=[
+            ft.DataColumn(ft.Text("pliego_id")),
+            ft.DataColumn(ft.Text("TIPO")),
+            ft.DataColumn(ft.Text("DESCRIPCION")),
+            ft.DataColumn(ft.Text("PESO")),
+        ],
+        rows=[
+            ft.DataRow(
+                cells=[
+                    ft.DataCell(ft.Text(str(row["pliego_id"]))),
+                    ft.DataCell(ft.Text(str(row["TIPO"]))),
+                    ft.DataCell(ft.Text(str(row["DESCRIPCION"]))),
+                    ft.DataCell(ft.Text(str(row["PESO"]))),
+                ]
+            )
+            for _, row in criterios.head(50).iterrows()
+        ],
+    )
+
+    # -------- CONTENEDORES SCROLLEABLES CON ALTURA FIJA --------
+    cont_general = ft.Container(
+        content=ft.Column([tabla_general], scroll=ft.ScrollMode.ALWAYS, expand=True),
+        height=page.height * 0.6,
+        border=ft.border.all(1, ft.Colors.GREY_400),
+        padding=10,
+    )
+
+    cont_requisitos = ft.Container(
+        content=ft.Column([tabla_requisitos], scroll=ft.ScrollMode.ALWAYS, expand=True),
+        height=page.height * 0.2,
+        border=ft.border.all(1, ft.Colors.GREY_400),
+        padding=10,
+    )
+
+    cont_criterios = ft.Container(
+        content=ft.Column([tabla_criterios], scroll=ft.ScrollMode.ALWAYS, expand=True),
+        height=page.height * 0.2,
+        border=ft.border.all(1, ft.Colors.GREY_400),
+        padding=10,
+    )
+
+    layout = ft.Column(
+        [
+            ft.Text("Proyectos", size=20, weight=ft.FontWeight.BOLD),
+            cont_general,
+            ft.Row(
+                [cont_requisitos, cont_criterios],
+                alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
+                expand=True,
+            ),
+            ft.ElevatedButton("Más detalles", on_click=go_to_details),
+        ],
+        spacing=10,
+        scroll=ft.ScrollMode.AUTO,
+        expand=True,
+    )
+
+    return ft.View("/", controls=[layout])
+
+
+# ---------------- APP ----------------
+def main(page: ft.Page):
+    page.title = "Visualización de Pliegos"
+    page.scroll = ft.ScrollMode.ALWAYS
+    page.session.clear()
+
+    def route_change(e):
+        page.views.clear()
+        if page.route == "/":
+            page.views.append(home_page(page))
+        elif page.route == "/details":
+            pliego_id = page.session.get("selected_id")
+            page.views.append(details_page(page, pliego_id))
+        page.update()
+
+    def view_pop(e):
+        page.views.pop()
+        top_view = page.views[-1]
+        page.go(top_view.route)
+
+    page.on_route_change = route_change
+    page.on_view_pop = view_pop
+    page.go("/")
+
+# ft.app(target=main)
+ft.app(target=main, view=ft.AppView.WEB_BROWSER)

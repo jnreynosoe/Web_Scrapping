@@ -81,8 +81,33 @@ def acceder_BOE(fecha_inicio, fecha_final):
         
     print("Publicaciones validas con modificaciones")
     pprint.pprint(publicaciones_licitaciones)
+    return publicaciones_licitaciones
 
+from bs4 import BeautifulSoup
+def acceder_HTML(listas_licitaciones):
+    # for publicacion in listas_licitaciones:
         
+    html = listas_licitaciones[0]
+    soup = BeautifulSoup(html, "html.parser")
+
+    link_xml = None
+
+    # Iterar por cada fila (<tr>)
+    for fila in soup.find_all("tr"):
+        tipo = fila.find("td", class_="tipoDocumento")
+        if tipo and "Anuncio de Licitación" in tipo.get_text(strip=True):
+            # Buscar el enlace <a> cuyo texto sea exactamente 'Xml'
+            enlace_xml = fila.find("a", string=lambda s: s and "Xml" in s)
+            if enlace_xml:
+                link_xml = enlace_xml.get("href")
+                break  # detenemos al encontrar el que nos interesa
+
+    if link_xml:
+        print("✅ Enlace al XML de Anuncio de Licitación:")
+        print(link_xml)
+    else:
+        print("⚠️ No se encontró el XML de Anuncio de Licitación.")
+
 # str="Acceso libre, directo, completo y gratuito a los pliegos de la contratación, en"
 
 def buscar_enlace_pliegos(xml_content):

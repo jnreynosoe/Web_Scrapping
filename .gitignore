@@ -8,6 +8,13 @@ __pycache__/
 
 # Extensiones PDF
 *.pdf
+*.txt
+*.xml
+*.xlsx
+*.xls
+*.odt
+*.json
+*.parquet
 
 # Distribution / packaging
 .Python
@@ -147,6 +154,9 @@ ENV/
 env.bak/
 venv.bak/
 
+#Carpeta Pliegos
+Pliegos/
+
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -190,6 +200,7 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file. However, if you prefer, 
 #  you could uncomment the following to ignore the entire vscode folder
 # .vscode/
+.docs/
 
 # Ruff stuff:
 .ruff_cache/

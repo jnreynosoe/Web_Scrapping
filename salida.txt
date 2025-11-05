@@ -1,3 +1,6 @@
-Entradas encontradas en el feed: 31
-
-----------------------------------------------------------------------------------------------------
+✅ Licitación T-SU70.10_062025 encontrada en:
+   📂 Pliegos\OTRAS ENTIDADES DEL SECTOR PÚBLICO\SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES\T-SU70.10_062025
+   📑 PDFs en TechnicalDocumentReference:
+      - Pliegos\OTRAS ENTIDADES DEL SECTOR PÚBLICO\SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES\T-SU70.10_062025\TechnicalDocumentReference\PPT CE.pdf
+   📑 PDFs en LegalDocumentReference:
+      - Pliegos\OTRAS ENTIDADES DEL SECTOR PÚBLICO\SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES\T-SU70.10_062025\LegalDocumentReference\PCAP.pdf

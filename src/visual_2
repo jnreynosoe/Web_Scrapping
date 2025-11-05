@@ -1,0 +1,194 @@
+import flet as ft
+import pandas as pd
+
+# ---------------- CARGA DE DATOS ----------------
+df_awarding = pd.read_parquet("Criterios_general.parquet", engine="pyarrow")
+df_tenderer = pd.read_parquet("Requisitos_general.parquet", engine="pyarrow")
+info_docs = pd.read_parquet("Documentacion_general.parquet", engine="pyarrow")
+data_maestra = pd.read_parquet("Pliegos_general.parquet", engine="pyarrow")
+
+# ---------------- PÁGINA DE DETALLES ----------------
+def details_page(page, item_id):
+    # Buscar registro por ID
+    # item = next((i for i in data_maestra if i["ID"] == item_id), None)
+    item = data_maestra[data_maestra["ID"]== item_id]
+    if not item:
+        return ft.Text("No se encontró el registro")
+
+    # Tabla de documentos asociados
+    if not info_docs.empty:
+        docs = info_docs[info_docs["pliego_id"] == item_id].to_dict(orient="records")
+    else:
+        docs = []
+
+    # --------- FORMULARIO EN GRILLA ----------
+    grid = ft.ResponsiveRow(
+        controls=[
+            ft.TextField(label="ID", value=str(item["ID"]), col={"sm": 2}),
+            ft.TextField(label="NOMBRE_PROYECTO", value=item["NOMBRE_PROYECTO"], col={"sm": 3}),
+            ft.TextField(label="ENTIDAD", value=item["ENTIDAD"], col={"sm": 3}),
+            ft.TextField(label="OBJETO_CONTRATO", value=item.get("OBJETO_CONTRATO", ""), col={"sm": 4}),
+            ft.TextField(label="IMPORTE", value=str(item.get("IMPORTE", "")), col={"sm": 2}),
+        ]
+    )
+
+    # --------- TABLA DE DOCUMENTOS ----------
+    tabla_docs = ft.DataTable(
+        columns=[
+            ft.DataColumn(ft.Text("pliego_id")),
+            ft.DataColumn(ft.Text("nombre_documento")),
+            ft.DataColumn(ft.Text("link_documento")),
+        ],
+        rows=[
+            ft.DataRow(
+                cells=[
+                    ft.DataCell(ft.Text(str(d["pliego_id"]))),
+                    ft.DataCell(ft.Text(d.get("nombre_documento", "—"))),
+                    ft.DataCell(ft.Text(d.get("link_documento", "—"))),
+                ]
+            )
+            for d in docs
+        ],
+    )
+
+    tabla_docs_contenedor = ft.Container(
+        content=ft.Column(
+            [tabla_docs],
+            scroll=ft.ScrollMode.ALWAYS,
+            expand=True,
+        ),
+        height=page.height * 0.3,
+        border=ft.border.all(1, ft.colors.GREY_400),
+        padding=10,
+    )
+
+    return ft.View(
+        "/details",
+        controls=[
+            ft.Text("Detalles del Proyecto", size=20, weight=ft.FontWeight.BOLD),
+            grid,
+            ft.Divider(),
+            ft.Text("Documentos relacionados", size=16),
+            tabla_docs_contenedor,
+            ft.ElevatedButton("Volver", on_click=lambda e: page.go("/")),
+        ],
+        scroll=ft.ScrollMode.ALWAYS,
+    )
+
+
+# ---------------- PÁGINA PRINCIPAL ----------------
+def home_page(page):
+    selected_id = None
+
+    def on_row_click(e):
+        nonlocal selected_id
+        selected_id = e.control.data["ID"]
+
+    def go_to_details(e):
+        if selected_id:
+            page.session.set("selected_id", selected_id)
+            page.go("/details")
+
+    # -------- TABLA MAESTRA (Pliegos_general) --------
+    tabla_maestra = ft.DataTable(
+        columns=[
+            ft.DataColumn(ft.Text("ID")),
+            ft.DataColumn(ft.Text("NOMBRE_PROYECTO")),
+            ft.DataColumn(ft.Text("ENTIDAD")),
+        ],
+        rows=[
+            ft.DataRow(
+                cells=[
+                    ft.DataCell(ft.Text(str(i["ID"]))),
+                    ft.DataCell(ft.Text(i["NOMBRE_PROYECTO"])),
+                    ft.DataCell(ft.Text(i["ENTIDAD"])),
+                ],
+                data=i,
+                on_select_changed=on_row_click,
+            )
+            for i in data_maestra
+        ],
+    )
+
+    tabla_awarding = ft.DataTable(
+        columns=[ft.DataColumn(ft.Text(c)) for c in df_awarding.columns[:3]],
+        rows=[
+            ft.DataRow(cells=[ft.DataCell(ft.Text(str(v))) for v in row[:3]])
+            for row in df_awarding.values
+        ],
+    )
+
+    tabla_tenderer = ft.DataTable(
+        columns=[ft.DataColumn(ft.Text(c)) for c in df_tenderer.columns[:3]],
+        rows=[
+            ft.DataRow(cells=[ft.DataCell(ft.Text(str(v))) for v in row[:3]])
+            for row in df_tenderer.values
+        ],
+    )
+
+    # -------- CONTENEDORES CON SCROLL Y ALTURA FIJA --------
+    cont_maestra = ft.Container(
+        content=ft.Column([tabla_maestra], scroll=ft.ScrollMode.ALWAYS, expand=True),
+        height=page.height * 0.6,
+        border=ft.border.all(1, ft.colors.GREY_400),
+        padding=10,
+    )
+
+    cont_awarding = ft.Container(
+        content=ft.Column([tabla_awarding], scroll=ft.ScrollMode.ALWAYS, expand=True),
+        height=page.height * 0.2,
+        border=ft.border.all(1, ft.colors.GREY_400),
+        padding=10,
+    )
+
+    cont_tenderer = ft.Container(
+        content=ft.Column([tabla_tenderer], scroll=ft.ScrollMode.ALWAYS, expand=True),
+        height=page.height * 0.2,
+        border=ft.border.all(1, ft.colors.GREY_400),
+        padding=10,
+    )
+
+    layout = ft.Column(
+        [
+            ft.Text("Proyectos", size=20, weight=ft.FontWeight.BOLD),
+            cont_maestra,
+            ft.Row(
+                [cont_awarding, cont_tenderer],
+                alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
+                expand=True,
+            ),
+            ft.ElevatedButton("Más detalles", on_click=go_to_details),
+        ],
+        spacing=10,
+        scroll=ft.ScrollMode.AUTO,
+        expand=True,
+    )
+
+    return ft.View("/", controls=[layout])
+
+
+# ---------------- APP ----------------
+def main(page: ft.Page):
+    page.title = "Demo Flet - Tablas relacionadas"
+    page.scroll = ft.ScrollMode.ALWAYS
+    page.session.clear()
+
+    def route_change(e):
+        page.views.clear()
+        if page.route == "/":
+            page.views.append(home_page(page))
+        elif page.route == "/details":
+            item_id = page.session.get("selected_id")
+            page.views.append(details_page(page, item_id))
+        page.update()
+
+    def view_pop(e):
+        page.views.pop()
+        top_view = page.views[-1]
+        page.go(top_view.route)
+
+    page.on_route_change = route_change
+    page.on_view_pop = view_pop
+    page.go("/")
+
+ft.app(target=main)
