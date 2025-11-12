@@ -237,6 +237,54 @@ def main(FEED,max_items=50):
         if summary: print(f"    Resumen: {summary}")
         if updated: print(f"    Updated: {updated}")
 
+## MÉTODO PARA DESCARGAR DOCUMENTOS EXTERNOS
+def guardar_documentos(data, base_path="docs"):
+    subcarpetas_importantes = ['LegalDocumentReference', 'TechnicalDocumentReference', "AdditionalDocumentReference"]
+    os.makedirs(base_path, exist_ok=True)
+
+    for key, items in data.items():
+        # Detectar si se topa con una lista. sino, ignorar
+        if key in subcarpetas_importantes:
+            if not isinstance(items, list):
+                continue
+
+            folder_path = os.path.join(base_path, key)
+            os.makedirs(folder_path, exist_ok=True)
+
+            #Buscar dentro de las claves las listas anidadas con la info
+            for grupo in items:
+                if not isinstance(grupo, list):
+                    continue
+
+                # Buscamos el ID (nombre del archivo)
+                nombre = None
+                url = None
+
+                for elemento in grupo:
+                    if isinstance(elemento, dict):
+                        if "ID" in elemento:
+                            nombre = elemento["ID"]
+                        elif "Attachment" in elemento:
+                            try:
+                                url = elemento["Attachment"][0]["ExternalReference"][0]["URI"]
+                            except (KeyError, IndexError, TypeError):
+                                pass
+
+                if nombre and url:
+                    try:
+                        # Descarga del archivo
+                        resp = requests.get(url)
+                        resp.raise_for_status()
+
+                        file_path = os.path.join(folder_path, nombre)
+                        with open(file_path, "wb") as f:
+                            f.write(resp.content)
+
+                        print(f"✅ Guardado: {file_path}")
+
+                    except Exception as e:
+                        print(f"⚠️ Error con {nombre}: {e}")
+
 def generador_de_ruta(info, base_dir="Pliegos"):
     data = info["ProcurementProject"][0]  # accede a la lista interna
     name = next((d["Name"] for d in data if "Name" in d), None)
@@ -252,8 +300,13 @@ def generador_de_ruta(info, base_dir="Pliegos"):
     # print("RESULTADO SOBRE EXTRACCION ID", ID_res)
     print("-----" * 100)
     print("Entidades", entidades_res)
-    jerarquia_path = entidades_res[-2]
-    sub_jerarquia_path = entidades_res[-3]
+    try:
+        jerarquia_path = entidades_res[-2]
+        sub_jerarquia_path = entidades_res[-3]
+    except:
+        jerarquia_path = entidades_res[-2]
+        sub_jerarquia_path = "NA"
+
     name=ID_res[0]
     name = name[:20].replace(' ','')
     title_clean = re.sub(r'[\\/*?:"<>|]', "_", name or "Sin_Titulo")
@@ -283,7 +336,7 @@ feed_base = "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion
 
 feed_base = feed_base
 # feed_base = feed_base_agregacion
-with open("salida_noviembre_11_05.txt", "w", encoding="utf-8") as f:
+with open("salida_noviembre_11_06.txt", "w", encoding="utf-8") as f:
         with redirect_stdout(f):
             # main(max_items=50)
             for fin_feed in zip_data.namelist():

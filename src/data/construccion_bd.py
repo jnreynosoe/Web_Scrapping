@@ -269,19 +269,19 @@ def extraccion_docs(info_docs, id):
                     if descripcion or uri:
                         registros.append({
                             "pliego_id": expediente_id,
-                            "tipo": tipo,
-                            "descripcion": descripcion,
+                            "TIPO": tipo,
+                            "DESCRIPCION": descripcion,
                             "URI": uri,
-                            "code_type": tipo.split()[-1],
+                            "CODIGO_TIPO": tipo.split()[-1],
                         })
 
             elif isinstance(doc, dict) and 'ID' in doc:
                 registros.append({
                     "pliego_id": expediente_id,
-                    "tipo": tipo,
-                    "descripcion": doc.get('ID'),
+                    "TIPO": tipo,
+                    "DESCRIPCION": doc.get('ID'),
                     "URI": doc.get('URI'),
-                    "code_type": tipo.split()[-1],
+                    "CODIGO_TIPO": tipo.split()[-1],
                 })
                         
             #         if isinstance(elemento, dict) and 'ID' in elemento:
@@ -440,7 +440,7 @@ def aplicar_filtro(df_general_P="", df_criterios_P="", df_requisitos_P="", filtr
     procurement = [match.value for match in jsonpath_expr.find(data)]
     jsonpath_expr = parse('$..RequiredCommodityClassification[*].ItemClassificationCode')
     codes = [match.value for match in jsonpath_expr.find(procurement)]
-    print(list(set(codes)))
+    # print(list(set(codes)))
 
 
 
@@ -457,17 +457,17 @@ sys.stderr = sys.stdout  # Opcional: también guarda errores
 
 # === Uso ===
 df_general, df_tendering, df_awarding, df_docs = unificar_pliegos_en_df("Pliegos")
-print("==== DATOS GENERAL ====")
-print(tabulate(df_general,tablefmt='fancy_grid'))
+# print("==== DATOS GENERAL ====")
+# print(tabulate(df_general,tablefmt='fancy_grid'))
 
-print("==== DATOS REQUISITOS CLASIFICACIÓN ====")
-print(tabulate(df_tendering,tablefmt='fancy_grid'))
+# print("==== DATOS REQUISITOS CLASIFICACIÓN ====")
+# print(tabulate(df_tendering,tablefmt='fancy_grid'))
 
-print("==== DATOS CRITERIOS DE ADJUDICACIÓN ====")
-print(tabulate(df_awarding,tablefmt='fancy_grid'))
+# print("==== DATOS CRITERIOS DE ADJUDICACIÓN ====")
+# print(tabulate(df_awarding,tablefmt='fancy_grid'))
 
-print("==== DOCUMENTACION ======")
-print(tabulate(df_docs,tablefmt='fancy_grid'))
+# print("==== DOCUMENTACION ======")
+# print(tabulate(df_docs,tablefmt='fancy_grid'))
 
 df_general.to_parquet("src\data\Pliegos_general.parquet", index=False, engine="pyarrow")
 df_tendering.to_parquet("src\data\Requisitos_general.parquet", index=False, engine="pyarrow")

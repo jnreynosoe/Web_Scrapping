@@ -3,6 +3,10 @@ import pandas as pd
 from filtros import PanelFiltros
 from resultados import PaginaResultados
 from detalle import PaginaDetalle
+
+from busquedas_guardadas import DialogoGuardarBusqueda, GestorBusquedas, PanelBusquedasGuardadas
+
+
 import sys, os
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 from utils.filtrador import filtrar_bd
@@ -15,6 +19,9 @@ class AppLicitaciones:
         self.page.scroll = "adaptive"
         self.page.padding = 20
         self.page.theme_mode = ft.ThemeMode.LIGHT
+
+        self.gestor_busquedas = GestorBusquedas()
+
 
         # Estado persistente
         self.estado = {
@@ -89,7 +96,7 @@ class AppLicitaciones:
         layout = ft.ResponsiveRow(
             [
                 ft.Container(bienvenida, col={"xs": 12}),
-                ft.Container(self.panel_filtros, col={"xs": 20, "md": 10, "lg": 8}, expand=True),
+                ft.Container(self.panel_filtros, col={"xs": 20, "md": 10, "lg": 18}, expand=True),
             ]
         )
 
@@ -101,7 +108,7 @@ class AppLicitaciones:
     # -------------------------
     def aplicar_filtros(self, filtros):
         self.estado["filtros"] = filtros
-        print(self.estado)
+        # print(self.estado)
 
         # Filtro simulado (puedes conectar tu lógica real)
         df_filtrado = self.df_general.copy()
@@ -142,7 +149,8 @@ class AppLicitaciones:
             page=self.page,
             df_general=self.df_filtrado,
             df_requisitos= self.df_requisito_fil,
-            df_criterios= self.df_criterios_fil, 
+            df_criterios= self.df_criterios_fil,
+            df_docs= self.df_docs, 
             on_detalles=self.mostrar_detalle)#, documentacion)
         # resultados.
         layout = ft.Column([resumen, resultados], spacing=20, expand=True)

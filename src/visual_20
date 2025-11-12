@@ -9,7 +9,7 @@ requisitos = pd.read_parquet("Requisitos_general.parquet", engine="pyarrow")
 criterios = pd.read_parquet("Criterios_general.parquet", engine="pyarrow")
 documentacion = pd.read_parquet("Documentacion_general.parquet", engine="pyarrow")
 
-print(tabulate(documentacion,tablefmt='fancy_grid'))
+# print(tabulate(documentacion,tablefmt='fancy_grid'))
 
 # ---------------- PÁGINA INICIAL DE FILTROS -----------
 def init_page(page,pliego_id):

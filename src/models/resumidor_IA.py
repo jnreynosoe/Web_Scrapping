@@ -5,21 +5,7 @@ from sentence_transformers import SentenceTransformer, util
 import torch
 from rapidfuzz import fuzz
 
-# ==========================================
-# 1️⃣  EXTRACCIÓN DE TEXTO DEL PDF
-# ==========================================
-# def extract_text_from_pdf(path):
-#     text = ""
-#     with fitz.open(path) as doc:
-#         for page in doc:
-#             text += page.get_text("text") + "\n"
-#     # limpieza básica
-#     text = re.sub(r"\s+", " ", text)
-#     return text
-
 import io
-import fitz
-import re
 import requests
 
 def extract_text_from_pdf(path_or_url):
@@ -79,6 +65,33 @@ def search_value(patterns, text):
 
 
 # ==========================================
+# 4️⃣  EXTRACCIÓN DE PRESUPUESTOS
+# ==========================================
+def extract_presupuesto(text):
+    """Extracción robusta de presupuesto con contexto"""
+    patterns = [
+        r"presupuesto\s+(?:base\s+)?(?:de\s+)?licitación[:\s]+(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)\s*€",
+        r"valor\s+estimado[:\s]+(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)\s*€",
+        r"importe\s+(?:total|máximo)[:\s]+(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)\s*€",
+        r"(?:€|EUR)\s*(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)"
+    ]
+    
+    for pat in patterns:
+        matches = re.finditer(pat, text, re.I)
+        # Devolver el valor más alto encontrado (suele ser el correcto)
+        valores = []
+        for m in matches:
+            val_str = m.group(1).replace('.', '').replace(',', '.')
+            try:
+                valores.append(float(val_str))
+            except:
+                continue
+        if valores:
+            return f"{max(valores):,.2f} €".replace(',', 'X').replace('.', ',').replace('X', '.')
+    
+    return None
+
+# ==========================================
 # 4️⃣  PIPELINE PRINCIPAL DE ANÁLISIS
 # ==========================================
 def analizar_pliego(path_pdf):
@@ -89,7 +102,8 @@ def analizar_pliego(path_pdf):
     # text = extract_text_from_pdf()
 
     # Cargar modelo semántico
-    model = SentenceTransformer("all-MiniLM-L6-v2")
+    # model = SentenceTransformer("all-MiniLM-L6-v2")
+    model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
 
     # --- OBJETO DEL CONTRATO ---
     objeto = find_semantic_snippet(text, "objeto del contrato", model)
@@ -105,6 +119,8 @@ def analizar_pliego(path_pdf):
     duracion = search_value([
         r"(?:duración|plazo).{0,50}?(\d+\s*(años|meses|días))"
     ], text)
+
+    presupuesto_mejorado = extract_presupuesto(text)
 
     # --- CRITERIOS DE ADJUDICACIÓN ---
     criterios = find_semantic_snippet(text, "criterios de adjudicación", model)
@@ -137,7 +153,8 @@ def analizar_pliego(path_pdf):
         "requisitos": {
             "requisitos_licitador": requisitos,
             "certificaciones_detectadas": certificaciones,
-        }
+        },
+        'presupuesto_procesado': presupuesto_mejorado,
     }
 
     return data
@@ -154,8 +171,11 @@ def resumir_texto(text, model="deepseek:14b"):
     """
     try:
         import subprocess, json
-        prompt = (f"Resume el siguiente texto en español, extrayendo los puntos más relevantes, ",
-        "ignora los textos que tengan muchas lineas bajas, ya que estos son documentos para rellenar:\n\n{text[:4000]}"
+        # Correccion sobre el Prompt
+        prompt = (
+            f"Resume el siguiente texto en español, extrayendo los puntos más relevantes, "
+            f"ignora los textos que tengan muchas lineas bajas, ya que estos son documentos para rellenar:\n\n"
+            f"{text[:4000]}"
         )
         cmd = ["ollama", "run", model, "--json"]
         proc = subprocess.run(cmd, input=prompt.encode("utf-8"), capture_output=True)

@@ -7,7 +7,7 @@ import traceback
 import extraccion_openPCSP as extractor
 import auxiliar_pandas as database
 # import analyzer  # si lo tienes
-extractor.main(50)
+
 # === SendGrid ===
 from sendgrid import SendGridAPIClient
 from sendgrid.helpers.mail import Mail

@@ -133,14 +133,24 @@ import pandas as pd
 #             self.page.snack_bar.open = True
 #             self.page.update()
 
+from chatbot_licitacion import BotonChatbotFlotante
+
 class PaginaResultados(ft.Container):
-    def __init__(self, page: ft.Page, df_general: pd.DataFrame, df_requisitos: pd.DataFrame, df_criterios: pd.DataFrame, on_detalles):
+    def __init__(self, page: ft.Page, df_general: pd.DataFrame, df_requisitos: pd.DataFrame, df_criterios: pd.DataFrame, df_docs: pd.DataFrame, on_detalles):
         super().__init__()
         self.page = page
         self.df_general = df_general
         self.df_requisitos = df_requisitos
         self.df_criterios = df_criterios
+        self.df_docs = df_docs
         self.on_detalles = on_detalles
+
+        # Crear botón flotante
+        self.btn_chatbot_flotante = BotonChatbotFlotante(page)
+
+        # Agregarlo a la página
+        if self.btn_chatbot_flotante not in page.overlay:
+            page.overlay.append(self.btn_chatbot_flotante)
 
         self.selected_row = None  # 👈 almacenará la fila seleccionada
 
@@ -250,6 +260,14 @@ class PaginaResultados(ft.Container):
     def _on_row_click(self, e):
         """Guarda la fila seleccionada."""
         self.selected_row = e.control.data
+
+        # Activar botón de chatbot con los docs de esta licitación
+        docs_licitacion = self.df_docs[self.df_docs["pliego_id"] == self.selected_row["ID"]]
+        self.btn_chatbot_flotante.activar(
+            df_docs=docs_licitacion,
+            nombre_licitacion=self.selected_row["NOMBRE_PROYECTO"]
+        )
+
         self.page.snack_bar = ft.SnackBar(
             content=ft.Text(f"✔️ Fila seleccionada: ID {self.selected_row['ID']}"),
             bgcolor=ft.Colors.BLUE_100,
@@ -268,3 +286,4 @@ class PaginaResultados(ft.Container):
             )
             self.page.snack_bar.open = True
             self.page.update()
+

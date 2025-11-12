@@ -8,7 +8,7 @@ def filtrando_df_general(df_general,filtros):
     # --- Filtro por CPV (lista de códigos dentro de cada celda) ---
     if filtros.get("cpv"):
         codigos_cpv = [c.split("-")[0] for c in filtros["cpv"]]
-        print("CODIGOS", codigos_cpv)
+        # print("CODIGOS", codigos_cpv)
 
         # def tiene_cpv_en_filtros(cpv_list):
         #     # for c in codigos_cpv:
@@ -113,28 +113,28 @@ def filtrar_bd(df_general, df_criterios, df_requisitos, df_documentos, filtros):
     documentos_filtrados = documentos_filtrado(df_documentos, general_filtrado)
 
     return general_filtrado, criterios_filtrados, requisitos_filtrados, documentos_filtrados
-import os
-base_path = r"src\data"
-df_general = pd.read_parquet(os.path.join(base_path, "Pliegos_general.parquet"), engine="pyarrow")
-# print(df_general["CPV"], df_general["IMPORTE"])
-df_requisitos = pd.read_parquet(os.path.join(base_path, "Requisitos_general.parquet"), engine="pyarrow")
-df_criterios = pd.read_parquet(os.path.join(base_path, "Criterios_general.parquet"), engine="pyarrow")
-df_docs = pd.read_parquet(os.path.join(base_path, "Documentacion_general.parquet"), engine="pyarrow")
+# import os
+# base_path = r"src\data"
+# df_general = pd.read_parquet(os.path.join(base_path, "Pliegos_general.parquet"), engine="pyarrow")
+# # print(df_general["CPV"], df_general["IMPORTE"])
+# df_requisitos = pd.read_parquet(os.path.join(base_path, "Requisitos_general.parquet"), engine="pyarrow")
+# df_criterios = pd.read_parquet(os.path.join(base_path, "Criterios_general.parquet"), engine="pyarrow")
+# df_docs = pd.read_parquet(os.path.join(base_path, "Documentacion_general.parquet"), engine="pyarrow")
 
-# Supongamos:
-filtros = {
-    "cpv": ["34955100-7 - Redes"],
-    "lugar": [],
-    "importe_min": 0,
-    "importe_max": 500000,
-    "entidades": []
-}
+# # Supongamos:
+# filtros = {
+#     "cpv": ["34955100-7 - Redes"],
+#     "lugar": [],
+#     "importe_min": 0,
+#     "importe_max": 500000,
+#     "entidades": []
+# }
 
-general_f, criterios_f, requisitos_f, docs_f = filtrar_bd(
-    df_general, df_criterios, df_requisitos, df_docs, filtros
-)
+# general_f, criterios_f, requisitos_f, docs_f = filtrar_bd(
+#     df_general, df_criterios, df_requisitos, df_docs, filtros
+# )
 
-print("General filtrado:", len(general_f))
-print("Criterios filtrados:", len(criterios_f))
-print("Requisitos filtrados:", len(requisitos_f))
-print("Docs filtrados:", len(docs_f))
+# print("General filtrado:", len(general_f))
+# print("Criterios filtrados:", len(criterios_f))
+# print("Requisitos filtrados:", len(requisitos_f))
+# print("Docs filtrados:", len(docs_f))

@@ -171,21 +171,21 @@ def main(max_items=50):
         #     id_, entidad, importe, estado = datos
         #     id_=id_.replace("/","_")
         #     id_=id_.replace(" ","")
-        #     resultados = [ruta for ruta in Path("Pliegos").rglob(id_) if ruta.is_dir()]
+        #     resultados = [ruta for ruta in Path(r"\\192.168.49.79\c$\Pliegos").rglob(id_) if ruta.is_dir()]
         #     if not resultados:
         #         dict_info=extraer_info(entry, claves)  
-        #         # if dict_info:
-        #         #     pass
+        # #         # if dict_info:
+        # #         #     pass
 
 
-        #         list_info_entries.append(dict_info)    
+        # #         list_info_entries.append(dict_info)    
 
-        #         # tenderer_qualification = entry.xpath("string(atom:TenderingTerms/atom:TendererQualificationRequest/atom:TechnicalEvaluationCriteria/atom:Description/text())",namespaces={"atom": "http://www.w3.org/2005/Atom"}).strip()
-        #         # print("TENDERER", tenderer_qualification)
+        # #         # tenderer_qualification = entry.xpath("string(atom:TenderingTerms/atom:TendererQualificationRequest/atom:TechnicalEvaluationCriteria/atom:Description/text())",namespaces={"atom": "http://www.w3.org/2005/Atom"}).strip()
+        # #         # print("TENDERER", tenderer_qualification)
                 
         #         folder_path = generador_de_ruta(dict_info)
-        #         save_json(dict_info, folder_path)
-        #         guardar_documentos(dict_info,folder_path)
+                # save_json(dict_info, folder_path)
+                # guardar_documentos(dict_info,folder_path)
 
         # for nod in entry:
         #     if len(nod)>0:

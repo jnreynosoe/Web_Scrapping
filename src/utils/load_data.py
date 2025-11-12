@@ -5,7 +5,7 @@ def load_datasets():
     # Calcula la ruta base del proyecto (no solo del archivo actual)
     base_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
     base_path = r"src\data"
-    print(f"Buscando archivos en: {os.path.abspath(base_path)}")
+    # print(f"Buscando archivos en: {os.path.abspath(base_path)}")
     try:
         df_general = pd.read_parquet(os.path.join(base_path, "Pliegos_general.parquet"), engine="pyarrow")
         df_requisitos = pd.read_parquet(os.path.join(base_path, "Requisitos_general.parquet"), engine="pyarrow")
@@ -27,5 +27,5 @@ def load_datasets():
         df_cpv = pd.DataFrame(columns=["codigo", "descripcion"])
 
     return df_general, df_requisitos, df_criterios, df_docs, df_cpv
-from tabulate import tabulate
-print(tabulate(load_datasets()[3]))
+# from tabulate import tabulate
+# print(tabulate(load_datasets()[3]))
