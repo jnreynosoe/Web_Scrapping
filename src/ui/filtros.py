@@ -917,6 +917,18 @@ class PanelFiltros(ft.Container):
             on_editar=self._editar_busqueda_guardada,
         )
 
+        self.txt_palabras_clave = ft.TextField(
+            label="Palabras clave (separadas por coma)",
+            hint_text="Ej: mantenimiento, software, energía",
+            width=400,
+        )
+
+        self.chk_incluir_pdf = ft.Checkbox(
+            label="Buscar también en los documentos asociados (PDFs)",
+            value=False,
+        )
+
+
         self.boton_guardar_busqueda = ft.ElevatedButton(
             "Guardar búsqueda",
             icon=ft.Icons.SAVE_AS_OUTLINED,
@@ -962,6 +974,9 @@ class PanelFiltros(ft.Container):
                             self.lugar_dropdown,
                             self.slider_importe,
                             self.slider_valores,
+                            ft.Text("🔍 Búsqueda por palabras clave", size=16, weight="bold"),
+                            self.txt_palabras_clave,
+                            self.chk_incluir_pdf,
                             ft.Row(self.checkboxes_entidades, wrap=True),
                             ft.Divider(),
                             ft.Row(
@@ -1007,16 +1022,34 @@ class PanelFiltros(ft.Container):
         # Asignar la página al filtro CPV cuando se monte el componente
         self.filtro_cpv.page = self.page
 
+
+    ##Descomentar esto para volver a lo anterior
+    # def get_filtros(self):
+    #     entidades = [c.label for c in self.checkboxes_entidades if c.value]
+    #     return {
+    #         "cpv": self.filtro_cpv.seleccionados,
+    #         "lugar": self.lugar_dropdown.value,
+    #         "importe_min": self.slider_importe.start_value,
+    #         "importe_max": self.slider_importe.end_value,
+    #         "entidades": entidades,
+    #     }
+
     def get_filtros(self):
         entidades = [c.label for c in self.checkboxes_entidades if c.value]
+        palabras_clave = []
+        if self.txt_palabras_clave.value:
+            palabras_clave = [p.strip().lower() for p in self.txt_palabras_clave.value.split(",") if p.strip()]
+        
         return {
             "cpv": self.filtro_cpv.seleccionados,
             "lugar": self.lugar_dropdown.value,
             "importe_min": self.slider_importe.start_value,
             "importe_max": self.slider_importe.end_value,
             "entidades": entidades,
+            "palabras_clave": palabras_clave,
+            "incluir_pdf": self.chk_incluir_pdf.value,
         }
-    
+        
     def _abrir_dialogo_guardar_busqueda(self, e):
         """Abre el diálogo para guardar la búsqueda actual"""
         if not self.page:

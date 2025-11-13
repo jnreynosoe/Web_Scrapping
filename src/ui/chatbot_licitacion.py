@@ -1415,7 +1415,6 @@ class ChatBotLicitacion(ft.AlertDialog):
                 self._mostrar_error(error_msg)
             
         except Exception as e:
-            print("error", e)
             self._mostrar_error(str(e))
         
     def _mostrar_respuesta(self, respuesta):

@@ -5,6 +5,25 @@ import re
 def filtrando_df_general(df_general,filtros):
     df_filtrado = df_general.copy()
 
+    # --- Filtro por palabras clave ---
+    if filtros.get("palabras_clave"):
+        palabras = [p.lower() for p in filtros["palabras_clave"]]
+        
+        def contiene_palabras(texto):
+            if not isinstance(texto, str):
+                return False
+            t = texto.lower()
+            return any(p in t for p in palabras)
+
+        # Filtra por coincidencias en campos generales
+        mask_general = (
+            df_filtrado["NOMBRE_PROYECTO"].apply(contiene_palabras)# |
+            # df_filtrado["DESCRIPCION"].apply(contiene_palabras)
+        )
+        
+        # Filtrar por ahora en general (los otros se integran en filtrar_bd)
+        df_filtrado = df_filtrado[mask_general]
+
     # --- Filtro por CPV (lista de códigos dentro de cada celda) ---
     if filtros.get("cpv"):
         codigos_cpv = [c.split("-")[0] for c in filtros["cpv"]]
@@ -99,20 +118,70 @@ def documentos_filtrado(documentos_general, df_filtrado):
     ids_validos = set(df_filtrado["ID"].unique())
     return documentos_general[documentos_general["pliego_id"].isin(ids_validos)]
 
-
 def filtrar_bd(df_general, df_criterios, df_requisitos, df_documentos, filtros):
-    """
-    Aplica todos los filtros sobre la base de datos principal y sus tablas relacionadas.
-    """
-    # Filtrado principal
     general_filtrado = filtrando_df_general(df_general, filtros)
-
-    # Tablas relacionadas (solo las filas correspondientes a los IDs filtrados)
     criterios_filtrados = criterios_filtrado(df_criterios, general_filtrado)
     requisitos_filtrados = requisitos_filtrado(df_requisitos, general_filtrado)
     documentos_filtrados = documentos_filtrado(df_documentos, general_filtrado)
 
+    # --- Extensión del filtro por palabras clave ---
+    if filtros.get("palabras_clave"):
+        palabras = [p.lower() for p in filtros["palabras_clave"]]
+
+        def contiene_palabras(texto):
+            if not isinstance(texto, str):
+                return False
+            t = texto.lower()
+            return any(p in t for p in palabras)
+
+        ids_encontrados = set(general_filtrado["ID"])
+
+        # Buscar coincidencias en criterios
+        if df_criterios is not None and not df_criterios.empty:
+            ids_en_criterios = set(
+                df_criterios.loc[df_criterios["DESCRIPCION"].apply(contiene_palabras), "pliego_id"]
+            )
+            ids_encontrados |= ids_en_criterios
+
+        # Buscar coincidencias en requisitos
+        if df_requisitos is not None and not df_requisitos.empty:
+            ids_en_requisitos = set(
+                df_requisitos.loc[df_requisitos["DESCRIPCION"].apply(contiene_palabras), "pliego_id"]
+            )
+            ids_encontrados |= ids_en_requisitos
+
+        # Buscar coincidencias en documentos (solo si el checkbox está activado)
+        if filtros.get("incluir_pdf") and df_documentos is not None and not df_documentos.empty:
+            ids_en_docs = set(
+                df_documentos.loc[df_documentos["texto_extraido"].apply(contiene_palabras), "pliego_id"]
+            )
+            ids_encontrados |= ids_en_docs
+
+        # Mantener solo los IDs donde haya coincidencias
+        general_filtrado = df_general[df_general["ID"].isin(ids_encontrados)]
+
+        # Actualizar tablas relacionadas
+        criterios_filtrados = criterios_filtrado(df_criterios, general_filtrado)
+        requisitos_filtrados = requisitos_filtrado(df_requisitos, general_filtrado)
+        documentos_filtrados = documentos_filtrado(df_documentos, general_filtrado)
+
     return general_filtrado, criterios_filtrados, requisitos_filtrados, documentos_filtrados
+
+
+##DESCOMENTAR PARA VOLVER A ANTERIOR
+# def filtrar_bd(df_general, df_criterios, df_requisitos, df_documentos, filtros):
+#     """
+#     Aplica todos los filtros sobre la base de datos principal y sus tablas relacionadas.
+#     """
+#     # Filtrado principal
+#     general_filtrado = filtrando_df_general(df_general, filtros)
+
+#     # Tablas relacionadas (solo las filas correspondientes a los IDs filtrados)
+#     criterios_filtrados = criterios_filtrado(df_criterios, general_filtrado)
+#     requisitos_filtrados = requisitos_filtrado(df_requisitos, general_filtrado)
+#     documentos_filtrados = documentos_filtrado(df_documentos, general_filtrado)
+
+#     return general_filtrado, criterios_filtrados, requisitos_filtrados, documentos_filtrados
 # import os
 # base_path = r"src\data"
 # df_general = pd.read_parquet(os.path.join(base_path, "Pliegos_general.parquet"), engine="pyarrow")
@@ -138,3 +207,6 @@ def filtrar_bd(df_general, df_criterios, df_requisitos, df_documentos, filtros):
 # print("Criterios filtrados:", len(criterios_f))
 # print("Requisitos filtrados:", len(requisitos_f))
 # print("Docs filtrados:", len(docs_f))
+
+def filtrando_palabras(df_general, df_criterios, df_requisitos, df_documentos, palabras):
+    pass
