@@ -339,7 +339,19 @@ feed_base = feed_base
 with open("salida_noviembre_11_06.txt", "w", encoding="utf-8") as f:
         with redirect_stdout(f):
             # main(max_items=50)
+            # for fin_feed in zip_data.namelist():
+            #     print(fin_feed)
+            #     FEED = feed_base+fin_feed
+            #     main(FEED)
+            start_from = "licitacionesPerfilesContratanteCompleto3_20251106_220354_2.atom"
+
+            start = False
             for fin_feed in zip_data.namelist():
-                print(fin_feed)
-                FEED = feed_base+fin_feed
+                if fin_feed == start_from:
+                    start = True
+                if not start:
+                    continue  # todavía no hemos llegado al archivo de inicio
+
+                print(fin_feed) 
+                FEED = feed_base + fin_feed
                 main(FEED)

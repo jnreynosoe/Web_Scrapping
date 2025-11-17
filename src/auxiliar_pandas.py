@@ -128,6 +128,7 @@ def extraccion_data_relevante(json):
         registros.append({  
             "ID": id_,
             "ENTIDAD": entidad,
+            "CPV": codes,
             "IMPORTE": importe,
             "ESTADO": estado,
             "NOMBRE_PROYECTO": name,

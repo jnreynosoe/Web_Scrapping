@@ -165,6 +165,7 @@ class PaginaResultados(ft.Container):
             columns=[
                 ft.DataColumn(ft.Text("ID")),
                 ft.DataColumn(ft.Text("NOMBRE_PROYECTO")),
+                ft.DataColumn(ft.Text("IMPORTE")),
                 ft.DataColumn(ft.Text("FECHA_LIMITE")),
             ],
             rows=[
@@ -172,6 +173,7 @@ class PaginaResultados(ft.Container):
                     cells=[
                         ft.DataCell(ft.Text(str(row["ID"]))),
                         ft.DataCell(ft.Text(str(row["NOMBRE_PROYECTO"]))),
+                        ft.DataCell(ft.Text(str(row["IMPORTE"]))),
                         ft.DataCell(ft.Text(str(row["FECHA_LIMITE"]))),
                     ],
                     data=row,  # 👈 guardamos la fila completa

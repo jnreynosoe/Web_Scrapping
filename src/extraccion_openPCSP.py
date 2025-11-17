@@ -161,19 +161,19 @@ def main(max_items=50):
         # folder_path = generador_de_ruta(summary)
     
 
-        # if "ESTADO: RES" in summary.upper() or "ESTADO: ADJ" in summary.upper() or "ESTADO: EV" in summary.upper():
-        #     actualizador_de_estados(summary)
-        #     print("LICITACION RESUELTA")
-        # else:      
-        #     datos = summary.split(";")
-        #     for i in range(len(datos)):
-        #         datos[i]= datos[i].split(":")[1]
-        #     id_, entidad, importe, estado = datos
-        #     id_=id_.replace("/","_")
-        #     id_=id_.replace(" ","")
-        #     resultados = [ruta for ruta in Path(r"\\192.168.49.79\c$\Pliegos").rglob(id_) if ruta.is_dir()]
-        #     if not resultados:
-        #         dict_info=extraer_info(entry, claves)  
+        if "ESTADO: RES" in summary.upper() or "ESTADO: ADJ" in summary.upper() or "ESTADO: EV" in summary.upper():
+            actualizador_de_estados(summary)
+            print("LICITACION RESUELTA")
+        else:      
+            datos = summary.split(";")
+            for i in range(len(datos)):
+                datos[i]= datos[i].split(":")[1]
+            id_, entidad, importe, estado = datos
+            id_=id_.replace("/","_")
+            id_=id_.replace(" ","")
+            resultados = [ruta for ruta in Path(r"\\192.168.49.79\c$\Pliegos").rglob(id_) if ruta.is_dir()]
+            if not resultados:
+                dict_info=extraer_info(entry, claves)  
         # #         # if dict_info:
         # #         #     pass
 
@@ -183,8 +183,8 @@ def main(max_items=50):
         # #         # tenderer_qualification = entry.xpath("string(atom:TenderingTerms/atom:TendererQualificationRequest/atom:TechnicalEvaluationCriteria/atom:Description/text())",namespaces={"atom": "http://www.w3.org/2005/Atom"}).strip()
         # #         # print("TENDERER", tenderer_qualification)
                 
-        #         folder_path = generador_de_ruta(dict_info)
-                # save_json(dict_info, folder_path)
+                folder_path = generador_de_ruta(dict_info)
+                save_json(dict_info, folder_path)
                 # guardar_documentos(dict_info,folder_path)
 
         # for nod in entry:
