@@ -359,8 +359,8 @@ class PaginaDetalle(ft.Container):
                 ft.DataRow(
                     cells=[
                         ft.DataCell(ft.Text(str(d["pliego_id"]))),
-                        ft.DataCell(ft.Text(str(d["tipo"]))),
-                        ft.DataCell(ft.Text(str(d["descripcion"]))),
+                        ft.DataCell(ft.Text(str(d["TIPO"]))),
+                        ft.DataCell(ft.Text(str(d["DESCRIPCION"]))),
                         ft.DataCell(ft.Text(str(d["URI"]))),
                     ]
                 )
@@ -433,7 +433,7 @@ class VisorPDF(ft.Container):
     def _build_ui(self):
         self.dropdown = ft.Dropdown(
             label="Selecciona un documento para previsualizar",
-            options=[ft.dropdown.Option(d["descripcion"]) for _, d in self.df_docs.iterrows()],
+            options=[ft.dropdown.Option(d["DESCRIPCION"]) for _, d in self.df_docs.iterrows()],
             width=500,
             on_change=self._on_select_doc,
         )
@@ -465,7 +465,7 @@ class VisorPDF(ft.Container):
 
     def _on_select_doc(self, e):
         descripcion = e.control.value
-        fila = self.df_docs[self.df_docs["descripcion"] == descripcion].iloc[0]
+        fila = self.df_docs[self.df_docs["DESCRIPCION"] == descripcion].iloc[0]
         pdf_src = fila.get("URI") or fila.get("ubicacion")
 
         if pdf_src.startswith("http"):

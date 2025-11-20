@@ -112,6 +112,7 @@ class AppLicitaciones:
 
         # Filtro simulado (puedes conectar tu lógica real)
         df_filtrado = self.df_general.copy()
+        # print(self.estado["filtros"])
         
         df_filtrado = filtrar_bd(self.df_general, self.df_criterios,self.df_requisitos,self.df_docs,self.estado["filtros"])
 
