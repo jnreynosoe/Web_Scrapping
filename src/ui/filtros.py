@@ -1,6 +1,5 @@
 import flet as ft 
 import pandas as pd
-# from datetime import datetime, timedelta, date
 import datetime
 from grupos_cpv import DialogoGrupoCPV, GestorGruposCPV, PanelGruposGuardados
 from busquedas_guardadas import DialogoGuardarBusqueda, GestorBusquedas, PanelBusquedasGuardadas
@@ -202,7 +201,7 @@ class PanelFiltros(ft.Container):
         ]
         self.checkboxes_entidades = [ft.Checkbox(label=e) for e in self.entidades]
 
-        # --- NUEVO: Estados de licitación ---
+        # Estados de licitación
         self.estados = {
             "PUB": "Publicado",
             "EV": "Evaluado", 
@@ -233,20 +232,7 @@ class PanelFiltros(ft.Container):
             alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
         )
 
-        # --- NUEVO: Filtro de fecha límite ---
-        # self.fecha_desde = ft.TextField(
-        #     label="Fecha límite desde (DD/MM/AAAA)",
-        #     hint_text="Ej: 01/12/2024",
-        #     width=190,
-        # )
-        
-        # self.fecha_hasta = ft.TextField(
-        #     label="Fecha límite hasta (DD/MM/AAAA)",
-        #     hint_text="Ej: 31/12/2024",
-        #     width=190,
-        # )
-
-        ##INCLUSION DE DATEPICKER
+        # DatePickers
         self.fecha_desde_picker = ft.DatePicker(
             first_date=datetime.date(2000, 1, 1),
             last_date=datetime.date(2100, 12, 31),
@@ -281,10 +267,11 @@ class PanelFiltros(ft.Container):
             on_editar=self._editar_busqueda_guardada,
         )
 
+        # BUSCADOR RÁPIDO - Movido arriba
         self.txt_palabras_clave = ft.TextField(
-            label="Palabras clave (separadas por coma)",
+            label="🔍 Búsqueda rápida por palabras clave",
             hint_text="Ej: mantenimiento, software, energía",
-            width=400,
+            expand=True,
         )
 
         self.chk_incluir_pdf = ft.Checkbox(
@@ -310,82 +297,108 @@ class PanelFiltros(ft.Container):
             style=ft.ButtonStyle(padding=20),
         )
 
+        # BARRA DE BÚSQUEDA RÁPIDA EN LA PARTE SUPERIOR
+        barra_busqueda_rapida = ft.Container(
+            content=ft.Row(
+                [
+                    self.txt_palabras_clave,
+                    self.chk_incluir_pdf,
+                    self.boton_filtrar,
+                ],
+                spacing=10,
+                alignment=ft.MainAxisAlignment.CENTER,
+            ),
+            padding=15,
+            border=ft.border.all(2, ft.Colors.BLUE_400),
+            border_radius=10,
+            bgcolor=ft.Colors.BLUE_50,
+        )
+
         # Estructura visual principal
-        self.content = ft.Row(
+        self.content = ft.Column(
             [
-                # Columna izquierda — CPV
-                ft.Container(
-                    content=ft.Column(
-                        [
-                            ft.Text("🧾 Códigos CPV", size=18, weight="bold"),
-                            self.filtro_cpv,
-                        ],
-                        spacing=10,
-                        scroll="auto"
-                    ),
-                    expand=2,
-                    padding=10,
-                    border=ft.border.all(1, ft.Colors.GREY_400),
-                    border_radius=10,
-                ),
-
-                # Columna central — Otros filtros
-                ft.Container(
-                    content=ft.Column(
-                        [
-                            ft.Text("🎯 Otros filtros", size=18, weight="bold"),
-                            self.lugar_dropdown,
-                            
-                            # --- NUEVO: Sección de fechas ---
-                            ft.Text("📅 Fecha límite de presentación", size=16, weight="bold"),
-                            ft.Row([self.fecha_desde, self.fecha_hasta], spacing=10),
-                            
-                            # --- NUEVO: Sección de estados ---
-                            ft.Text("📊 Estado de la licitación", size=16, weight="bold"),
-                            ft.Row(self.checkboxes_estados, wrap=True, spacing=5),
-                            
-                            ft.Divider(),
-                            self.slider_importe,
-                            self.slider_valores,
-                            
-                            ft.Text("🏢 Tipo de entidad", size=16, weight="bold"),
-                            ft.Row(self.checkboxes_entidades, wrap=True),
-                            
-                            ft.Divider(),
-                            ft.Text("🔍 Búsqueda por palabras clave", size=16, weight="bold"),
-                            self.txt_palabras_clave,
-                            self.chk_incluir_pdf,
-                            ft.Divider(),
-                            ft.Row(
-                                [self.boton_guardar_busqueda, self.boton_filtrar],
-                                alignment=ft.MainAxisAlignment.END,
+                # BUSCADOR RÁPIDO SUPERIOR
+                barra_busqueda_rapida,
+                
+                ft.Divider(height=20, thickness=2),
+                
+                # FILA DE FILTROS DETALLADOS
+                ft.Row(
+                    [
+                        # Columna izquierda — CPV
+                        ft.Container(
+                            content=ft.Column(
+                                [
+                                    ft.Text("🧾 Códigos CPV", size=18, weight="bold"),
+                                    self.filtro_cpv,
+                                ],
+                                spacing=10,
+                                scroll="auto"
                             ),
-                        ],
-                        spacing=15,
-                        scroll="auto"
-                    ),
-                    expand=1,
-                    padding=10,
-                    border=ft.border.all(1, ft.Colors.GREY_400),
-                    border_radius=10,
-                ),
+                            expand=2,
+                            padding=10,
+                            border=ft.border.all(1, ft.Colors.GREY_400),
+                            border_radius=10,
+                        ),
 
-                # Columna derecha — Búsquedas guardadas
-                ft.Container(
-                    content=ft.Column(
-                        [
-                            self.panel_busquedas,
-                        ],
-                        scroll="auto"
-                    ),
-                    expand=1,
-                    padding=10,
-                    border=ft.border.all(1, ft.Colors.GREY_400),
-                    border_radius=10,
+                        # Columna central — Otros filtros
+                        ft.Container(
+                            content=ft.Column(
+                                [
+                                    ft.Text("🎯 Otros filtros", size=18, weight="bold"),
+                                    self.lugar_dropdown,
+                                    
+                                    # Sección de fechas
+                                    ft.Text("📅 Fecha límite de presentación", size=16, weight="bold"),
+                                    ft.Row([self.fecha_desde, self.fecha_hasta], spacing=10),
+                                    
+                                    # Sección de estados
+                                    ft.Text("📊 Estado de la licitación", size=16, weight="bold"),
+                                    ft.Row(self.checkboxes_estados, wrap=True, spacing=5),
+                                    
+                                    ft.Divider(),
+                                    self.slider_importe,
+                                    self.slider_valores,
+                                    
+                                    ft.Text("🏢 Tipo de entidad", size=16, weight="bold"),
+                                    ft.Row(self.checkboxes_entidades, wrap=True),
+                                    
+                                    ft.Divider(),
+                                    ft.Row(
+                                        [self.boton_guardar_busqueda],
+                                        alignment=ft.MainAxisAlignment.END,
+                                    ),
+                                ],
+                                spacing=15,
+                                scroll="auto"
+                            ),
+                            expand=1,
+                            padding=10,
+                            border=ft.border.all(1, ft.Colors.GREY_400),
+                            border_radius=10,
+                        ),
+
+                        # Columna derecha — Búsquedas guardadas
+                        ft.Container(
+                            content=ft.Column(
+                                [
+                                    self.panel_busquedas,
+                                ],
+                                scroll="auto"
+                            ),
+                            expand=1,
+                            padding=10,
+                            border=ft.border.all(1, ft.Colors.GREY_400),
+                            border_radius=10,
+                        ),
+                    ],
+                    spacing=20,
+                    alignment=ft.MainAxisAlignment.START,
+                    expand=True,
                 ),
             ],
-            spacing=20,
-            alignment=ft.MainAxisAlignment.START,
+            spacing=10,
+            expand=True,
         )
 
         # Estilo del contenedor principal
@@ -402,21 +415,16 @@ class PanelFiltros(ft.Container):
     def get_filtros(self):
         entidades = [c.label for c in self.checkboxes_entidades if c.value]
         
-        # --- NUEVO: Extraer estados seleccionados ---
-        # print(estados)
+        # Extraer estados seleccionados
         estados_aux = [c.label.split(" - ")[0] for c in self.checkboxes_estados if c.value]
         invertido = {v: k for k, v in self.estados.items()}
         estados = [invertido[es] for es in estados_aux]
-        # print(self.estados)
-        # for c in self.checkboxes_estados:
-        #     if c.value:
-        #         print(c.label)
         
         palabras_clave = []
         if self.txt_palabras_clave.value:
             palabras_clave = [p.strip().lower() for p in self.txt_palabras_clave.value.split(",") if p.strip()]
         
-        # --- NUEVO: Parsear fechas ---
+        # Parsear fechas
         fecha_desde_dt = None
         fecha_hasta_dt = None
         
@@ -424,7 +432,7 @@ class PanelFiltros(ft.Container):
             try:
                 fecha_desde_dt = datetime.datetime.strptime(self.fecha_desde.value, "%d/%m/%Y")
             except ValueError:
-                pass  # Si el formato es incorrecto, se ignora
+                pass
         
         if self.fecha_hasta.value:
             try:
@@ -438,9 +446,9 @@ class PanelFiltros(ft.Container):
             "importe_min": self.slider_importe.start_value,
             "importe_max": self.slider_importe.end_value,
             "entidades": entidades,
-            "estados": estados,  # NUEVO
-            "fecha_desde": fecha_desde_dt,  # NUEVO
-            "fecha_hasta": fecha_hasta_dt,  # NUEVO
+            "estados": estados,
+            "fecha_desde": fecha_desde_dt,
+            "fecha_hasta": fecha_hasta_dt,
             "palabras_clave": palabras_clave,
             "incluir_pdf": self.chk_incluir_pdf.value,
         }
@@ -519,7 +527,7 @@ class PanelFiltros(ft.Container):
         for checkbox in self.checkboxes_entidades:
             checkbox.value = checkbox.label in filtros.get("entidades", [])
         
-        # --- NUEVO: Aplicar estados ---
+        # Aplicar estados
         for checkbox in self.checkboxes_estados:
             estado_codigo = checkbox.label.split(" - ")[0]
             checkbox.value = estado_codigo in filtros.get("estados", [])
@@ -528,7 +536,7 @@ class PanelFiltros(ft.Container):
         self.slider_importe.start_value = filtros.get("importe_min", 0)
         self.slider_importe.end_value = filtros.get("importe_max", 1_000_000)
         
-        # --- NUEVO: Aplicar fechas ---
+        # Aplicar fechas
         fecha_desde = filtros.get("fecha_desde")
         fecha_hasta = filtros.get("fecha_hasta")
         

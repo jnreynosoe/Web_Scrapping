@@ -1541,7 +1541,20 @@ class DialogoEditarBusqueda(ft.AlertDialog):
         filtros = self.busqueda_original["filtros"]
         
         # CPVs (mostrar resumen, permitir edición completa sería complejo)
+        self.filtros_editados = filtros
         cpvs_texto = f"{len(filtros.get('cpv', []))} CPVs seleccionados"
+        # self.cpv_seleccionados = self.filtros_editados.get("cpv", []).copy()
+        # self.chips_cpv = ft.Row(wrap=True, spacing=5, scroll="auto")
+        # self._actualizar_chips_cpv()
+
+        # Buscador de CPV
+        # self.txt_buscar_cpv = ft.TextField(
+        #     label="Buscar y añadir CPVs",
+        #     hint_text="Mínimo 4 caracteres",
+        #     width=600,
+        #     on_change=self._buscar_cpv,
+        # )
+        # self.lista_cpv = ft.ListView(height=150, spacing=3)
         
         # Lugar
         self.dd_lugar = ft.Dropdown(
@@ -1603,6 +1616,7 @@ class DialogoEditarBusqueda(ft.AlertDialog):
         return ft.Column(
             [
                 ft.Text(f"📋 CPVs: {cpvs_texto}", size=12),
+                # self.chips
                 ft.Divider(),
                 self.dd_lugar,
                 ft.Text("Entidades:", size=12, weight="bold"),
@@ -1619,6 +1633,62 @@ class DialogoEditarBusqueda(ft.AlertDialog):
             spacing=10,
             scroll="auto",
         )
+    # Comentar desde aqui --------------------
+    # def _actualizar_chips_cpv(self):
+    #     self.chips_cpv.controls.clear()
+    #     if not self.cpv_seleccionados:
+    #         self.chips_cpv.controls.append(
+    #             ft.Text("No hay CPVs seleccionados", color=ft.Colors.GREY_600, size=12)
+    #         )
+    #     else:
+    #         for cpv in self.cpv_seleccionados:
+    #             self.chips_cpv.controls.append(
+    #                 ft.Chip(
+    #                     label=ft.Text(cpv, size=11),
+    #                     on_delete=lambda e, c=cpv: self._eliminar_cpv(c)
+    #                 )
+    #             )
+
+    # def _eliminar_cpv(self, cpv):
+    #     if cpv in self.cpv_seleccionados:
+    #         self.cpv_seleccionados.remove(cpv)
+    #         self._actualizar_chips_cpv()
+    #         self.chips_cpv.update()
+
+    # def _buscar_cpv(self, e):
+    #     texto = e.control.value.lower().strip()
+    #     self.lista_cpv.controls.clear()
+
+    #     if len(texto) < 4:
+    #         self.lista_cpv.controls.append(
+    #             ft.Text("🔎 Escribe al menos 4 caracteres", size=12)
+    #         )
+    #     else:
+    #         opciones = [f"{row.codigo} - {row.descripcion}" for _, row in self.df_cpv.iterrows()]
+    #         coincidencias = [op for op in opciones if texto in op.lower()]
+            
+    #         if coincidencias:
+    #             for op in coincidencias[:30]:
+    #                 self.lista_cpv.controls.append(
+    #                     ft.TextButton(
+    #                         op,
+    #                         on_click=lambda e, o=op: self._agregar_cpv(o)
+    #                     )
+    #                 )
+    #         else:
+    #             self.lista_cpv.controls.append(
+    #                 ft.Text("⚠️ No hay coincidencias", color=ft.Colors.RED_400)
+    #             )
+        
+    #     self.lista_cpv.update()
+
+    # def _agregar_cpv(self, cpv):
+    #     if cpv not in self.cpv_seleccionados:
+    #         self.cpv_seleccionados.append(cpv)
+    #         self._actualizar_chips_cpv()
+    #         self.chips_cpv.update()
+
+    # Hasta aqui ----------------------------------
     
     def _guardar(self, e):
         nombre = self.txt_nombre.value.strip()

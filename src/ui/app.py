@@ -152,9 +152,12 @@ class AppLicitaciones:
             df_requisitos= self.df_requisito_fil,
             df_criterios= self.df_criterios_fil,
             df_docs= self.df_docs, 
-            on_detalles=self.mostrar_detalle)#, documentacion)
+            on_detalles=self.mostrar_detalle,
+            filtros_aplicados=self.estado["filtros"],
+            on_aplicar_filtros=self.aplicar_filtros,  # ← Tu callback
+            df_completo=self.df_general)#, documentacion)
         # resultados.
-        layout = ft.Column([resumen, resultados], spacing=20, expand=True)
+        layout = ft.Column([resumen, resultados], spacing=10, expand=True)
 
         self.page.add(layout)
         self.page.update()

@@ -1035,6 +1035,18 @@ class PaginaResultados(ft.Container):
             padding=10,
         )
 
+        # self.cont_general = ft.Container(
+        #     content=ft.Scrollable(
+        #         content = self._crear_tabla_general(), 
+        #         scroll=ft.ScrollMode.ALWAYS, 
+        #         expand=True
+        #     ),
+        #     height=self.page.height * 0.6,
+        #     border=ft.border.all(1, ft.Colors.GREY_400),
+        #     border_radius=10,
+        #     padding=10,
+        # )
+
         # -------- TABLAS RELACIONADAS --------
         tabla_requisitos = self._make_table(
             self.df_requisitos.head(50),
@@ -1130,11 +1142,17 @@ class PaginaResultados(ft.Container):
             df_filtrado = self.df_general
 
         return ft.DataTable(
+            data_row_min_height=20,
+            data_row_max_height=80,
+            column_spacing=15,
             columns=[
                 ft.DataColumn(ft.Text("⭐")),
-                ft.DataColumn(ft.Text("ID")),
-                ft.DataColumn(ft.Text("NOMBRE_PROYECTO")),
-                ft.DataColumn(ft.Text("FECHA_LIMITE")),
+                # ft.DataColumn(ft.Text("ID", weight=ft.FontWeight.BOLD)),
+                ft.DataColumn(ft.Text("NOMBRE_PROYECTO", weight=ft.FontWeight.BOLD)),
+                ft.DataColumn(ft.Text("ENTIDAD", weight=ft.FontWeight.BOLD)),
+                ft.DataColumn(ft.Text("IMPORTE", weight=ft.FontWeight.BOLD)),
+                ft.DataColumn(ft.Text("FECHA PUBLICACIÓN", weight=ft.FontWeight.BOLD)),
+                ft.DataColumn(ft.Text("FECHA LIMITE", weight=ft.FontWeight.BOLD)),
             ],
             rows=[
                 ft.DataRow(
@@ -1148,9 +1166,46 @@ class PaginaResultados(ft.Container):
                                 size=20,
                             )
                         ),
-                        ft.DataCell(ft.Text(str(row["ID"]))),
-                        ft.DataCell(ft.Text(str(row["NOMBRE_PROYECTO"]))),
-                        ft.DataCell(ft.Text(str(row["FECHA_LIMITE"]))),
+                        # ft.DataCell(ft.Text(str(row["ID"]))),
+                        ft.DataCell(
+                            ft.Container(
+                                content=ft.Text(
+                                    str(row["NOMBRE_PROYECTO"]),
+                                    max_lines=None,
+                                    overflow=ft.TextOverflow.VISIBLE,
+                                ),
+                                width =( self.page.width*.92)*.39
+                                # width=350,  # Ancho aquí
+                            )
+                        ),
+                        ft.DataCell(
+                            ft.Container(
+                                content=ft.Text(
+                                    str(row["ENTIDAD"]),
+                                    max_lines=None,
+                                    overflow=ft.TextOverflow.VISIBLE,
+                                ),
+                                width =( self.page.width*.92)*.24
+                            )
+                        ),
+                        ft.DataCell(
+                            ft.Container(
+                                content=ft.Text(str(row["IMPORTE"])),
+                                width =( self.page.width*.92)*.15
+                            )
+                        ),
+                        ft.DataCell(
+                            ft.Container(
+                                content=ft.Text(str(row["FECHA_ACTUALIZACION"]).split("T")[0]),
+                                width =( self.page.width*.92)*.11
+                            )
+                        ),
+                        ft.DataCell(
+                            ft.Container(
+                                content=ft.Text(str(row["FECHA_LIMITE"])),
+                                width =( self.page.width*.92)*.11
+                            )
+                        ),
                     ],
                     data=row,
                     on_select_changed=self._on_row_click,
