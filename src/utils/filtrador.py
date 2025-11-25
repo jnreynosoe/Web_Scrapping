@@ -13,7 +13,16 @@ def filtrando_df_general(df_general,filtros):
             if not isinstance(texto, str):
                 return False
             t = texto.lower()
-            return any(p in t for p in palabras)
+
+            # Crear un patrón regex que busque palabras completas
+            # \b asegura que no hay caracteres alfabéticos antes o después
+            patrones = [r"\b{}\b".format(re.escape(p.lower())) for p in palabras]
+
+            # Unir todos los patrones en una sola expresión con OR
+            patron_final = "|".join(patrones)
+
+            # Buscar coincidencia de palabra completa
+            return re.search(patron_final, t) is not None
 
         # Filtra por coincidencias en campos generales
         mask_general = (
@@ -132,7 +141,16 @@ def filtrar_bd(df_general, df_criterios, df_requisitos, df_documentos, filtros):
             if not isinstance(texto, str):
                 return False
             t = texto.lower()
-            return any(p in t for p in palabras)
+
+            # Crear un patrón regex que busque palabras completas
+            # \b asegura que no hay caracteres alfabéticos antes o después
+            patrones = [r"\b{}\b".format(re.escape(p.lower())) for p in palabras]
+
+            # Unir todos los patrones en una sola expresión con OR
+            patron_final = "|".join(patrones)
+
+            # Buscar coincidencia de palabra completa
+            return re.search(patron_final, t) is not None
 
         ids_encontrados = set(general_filtrado["ID"])
 

@@ -334,12 +334,12 @@ feed_base = "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion
 # feed_base_menores = "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/"
 # feed_base_agregacion = "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/"
 
-feed_base = feed_base
-# feed_base = feed_base_agregacion
-with open("salida_noviembre_11_06.txt", "w", encoding="utf-8") as f:
-        with redirect_stdout(f):
-            # main(max_items=50)
-            for fin_feed in zip_data.namelist():
-                print(fin_feed)
-                FEED = feed_base+fin_feed
-                main(FEED)
+# feed_base = feed_base
+# # feed_base = feed_base_agregacion
+# with open("salida_noviembre_11_06.txt", "w", encoding="utf-8") as f:
+#         with redirect_stdout(f):
+#             # main(max_items=50)
+#             for fin_feed in zip_data.namelist():
+#                 print(fin_feed)
+#                 FEED = feed_base+fin_feed
+#                 main(FEED)

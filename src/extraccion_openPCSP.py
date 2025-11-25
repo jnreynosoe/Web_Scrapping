@@ -411,7 +411,7 @@ def actualizador_de_estados(summary,folder_path="Pliegos",base_dir="Pliegos"):
         # ("")
 
 if __name__ == "__main__":
-    with open("salida_sin_nada.txt", "w", encoding="utf-8") as f:
+    with open("salida_sin_nada_14_11.txt", "w", encoding="utf-8") as f:
         with redirect_stdout(f):
             main(max_items=50)
 # actualizador_de_estados("Id licitación: 6585/2025; Órgano de Contratación: Alcaldía del Ayuntamiento de Utiel; Importe: 30000 EUR; Estado: PUB","Pliegos/ENTIDADES LOCALES/")

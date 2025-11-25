@@ -1,10 +1,17 @@
 import flet as ft
 import pandas as pd
-from filtros import PanelFiltros
-from resultados import PaginaResultados
-from detalle import PaginaDetalle
-
-from busquedas_guardadas import DialogoGuardarBusqueda, GestorBusquedas, PanelBusquedasGuardadas
+try:
+    # Cuando se ejecuta desde main.py
+    from filtros import PanelFiltros
+    from resultados import PaginaResultados
+    from detalle import PaginaDetalle
+    from busquedas_guardadas import DialogoGuardarBusqueda, GestorBusquedas, PanelBusquedasGuardadas
+except ImportError:
+    # Cuando se ejecuta desde src/ui/
+    from .filtros import PanelFiltros
+    from .resultados import PaginaResultados
+    from .detalle import PaginaDetalle
+    from .busquedas_guardadas import DialogoGuardarBusqueda, GestorBusquedas, PanelBusquedasGuardadas
 
 
 import sys, os
@@ -151,7 +158,10 @@ class AppLicitaciones:
             df_requisitos= self.df_requisito_fil,
             df_criterios= self.df_criterios_fil,
             df_docs= self.df_docs, 
-            on_detalles=self.mostrar_detalle)#, documentacion)
+            on_detalles=self.mostrar_detalle,
+            filtros_aplicados= self.estado["filtros"],
+            on_aplicar_filtros= self.aplicar_filtros,
+            df_completo= self.df_general)#, documentacion)
         # resultados.
         layout = ft.Column([resumen, resultados], spacing=20, expand=True)
 

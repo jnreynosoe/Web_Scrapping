@@ -309,7 +309,11 @@ import threading
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 from models.resumidor_IA import analizar_pliego
-from chatbot_licitacion import abrir_chatbot_licitacion  # Importar la función del chatbot
+try:
+    from chatbot_licitacion import abrir_chatbot_licitacion  # Importar la función del chatbot
+except:
+    from .chatbot_licitacion import abrir_chatbot_licitacion  # Importar la función del chatbot
+
 
 class PaginaDetalle(ft.Container):
     def __init__(self, row, docs, page=ft.Page):
